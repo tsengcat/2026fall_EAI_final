@@ -1,0 +1,51 @@
+{
+  "type": "object",
+  "properties": {
+    "dog_visible": {
+      "type": "boolean"
+    },
+    "dog_action": {
+      "type": "string",
+      "enum": [
+        "biting_pulling",
+        "sniffing",
+        "standing",
+        "walking",
+        "running",
+        "jumping",
+        "lying",
+        "not_visible"
+      ]
+    },
+    "curtain_state": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "pulled",
+        "fallen"
+      ]
+    },
+    "object_damaged": {
+      "type": "boolean"
+    },
+    "alert_level": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "warning",
+        "critical"
+      ]
+    },
+    "report": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "dog_visible",
+    "dog_action",
+    "curtain_state",
+    "object_damaged",
+    "alert_level",
+    "report"
+  ]
+}

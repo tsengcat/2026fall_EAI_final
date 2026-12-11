@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "properties": {
+    "dog_visible": {
+      "type": "boolean"
+    },
+    "dog_location": {
+      "type": "string",
+      "enum": [
+        "on_table",
+        "on_floor",
+        "on_other_furniture",
+        "not_visible"
+      ]
+    },
+    "dog_action": {
+      "type": "string",
+      "enum": [
+        "sniffing_licking",
+        "standing",
+        "walking",
+        "running",
+        "jumping",
+        "lying",
+        "not_visible"
+      ]
+    },
+    "furniture_fallen": {
+      "type": "boolean"
+    },
+    "glass_broken": {
+      "type": "boolean"
+    },
+    "alert_level": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "warning",
+        "critical"
+      ]
+    },
+    "report": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "dog_visible",
+    "dog_location",
+    "dog_action",
+    "furniture_fallen",
+    "glass_broken",
+    "alert_level",
+    "report"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "type": "object",
+  "properties": {
+    "per_image": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "index": {
+            "type": "integer"
+          },
+          "dog_visible": {
+            "type": "boolean"
+          },
+          "dog_location": {
+            "type": "string",
+            "enum": [
+              "on_table",
+              "on_floor",
+              "on_other_furniture",
+              "not_visible",
+              "unclear"
+            ]
+          },
+          "table_state": {
+            "type": "string",
+            "enum": [
+              "upright",
+              "tipping",
+              "fallen",
+              "unclear"
+            ]
+          }
+        },
+        "required": [
+          "index",
+          "dog_visible",
+          "dog_location",
+          "table_state"
+        ]
+      }
+    },
+    "dog_was_on_table": {
+      "type": "boolean"
+    },
+    "furniture_fallen": {
+      "type": "boolean"
+    },
+    "glass_broken": {
+      "type": "boolean"
+    },
+    "caused_by_dog": {
+      "type": "boolean"
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "pet_on_table",
+          "pet_jumping",
+          "furniture_fallen",
+          "glass_broken",
+          "pet_running",
+          "pet_left_view",
+          "person_present",
+          "food_present",
+          "water_spill",
+          "no_event"
+        ]
+      }
+    },
+    "alert_level": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "warning",
+        "critical"
+      ]
+    },
+    "report": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "per_image",
+    "dog_was_on_table",
+    "furniture_fallen",
+    "glass_broken",
+    "caused_by_dog",
+    "keywords",
+    "alert_level",
+    "report"
+  ]
+}

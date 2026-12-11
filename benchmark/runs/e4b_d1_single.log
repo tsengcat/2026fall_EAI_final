@@ -1,0 +1,125 @@
+demo1_glass_table/single/t00.0/single_v2 run0 5/5 0.56s
+demo1_glass_table/single/t00.0/single_v3 run0 5/5 0.56s
+demo1_glass_table/single/t00.5/single_v2 run0 5/5 0.57s
+demo1_glass_table/single/t00.5/single_v3 run0 5/5 0.62s
+demo1_glass_table/single/t01.0/single_v2 run0 5/5 0.55s
+demo1_glass_table/single/t01.0/single_v3 run0 5/5 0.55s
+demo1_glass_table/single/t01.5/single_v2 run0 5/5 0.47s
+demo1_glass_table/single/t01.5/single_v3 run0 5/5 0.55s
+demo1_glass_table/single/t02.0/single_v2 run0 4/5 0.51s
+demo1_glass_table/single/t02.0/single_v3 run0 5/5 0.49s
+demo1_glass_table/single/t02.5/single_v2 run0 5/5 0.54s
+demo1_glass_table/single/t02.5/single_v3 run0 5/5 0.57s
+demo1_glass_table/single/t03.0/single_v2 run0 5/5 0.58s
+demo1_glass_table/single/t03.0/single_v3 run0 5/5 0.56s
+demo1_glass_table/single/t03.5/single_v2 run0 5/5 0.61s
+demo1_glass_table/single/t03.5/single_v3 run0 5/5 0.61s
+demo1_glass_table/single/t04.0/single_v2 run0 5/5 0.6s
+demo1_glass_table/single/t04.0/single_v3 run0 5/5 0.62s
+demo1_glass_table/single/t04.5/single_v2 run0 5/5 0.65s
+demo1_glass_table/single/t04.5/single_v3 run0 5/5 0.63s
+demo1_glass_table/single/t05.0/single_v2 run0 5/5 0.53s
+demo1_glass_table/single/t05.0/single_v3 run0 5/5 0.54s
+demo1_glass_table/single/t05.5/single_v2 run0 5/5 0.5s
+demo1_glass_table/single/t05.5/single_v3 run0 5/5 0.54s
+demo1_glass_table/single/t06.0/single_v2 run0 5/5 0.5s
+demo1_glass_table/single/t06.0/single_v3 run0 5/5 0.54s
+demo1_glass_table/single/t06.5/single_v2 run0 5/5 0.55s
+demo1_glass_table/single/t06.5/single_v3 run0 5/5 0.52s
+demo1_glass_table/single/t07.0/single_v2 run0 2/2 0.55s
+demo1_glass_table/single/t07.0/single_v3 run0 2/2 0.55s
+demo1_glass_table/single/t07.5/single_v2 run0 2/4 0.57s
+demo1_glass_table/single/t07.5/single_v3 run0 2/4 0.52s
+demo1_glass_table/single/t08.0/single_v2 run0 2/5 0.55s
+demo1_glass_table/single/t08.0/single_v3 run0 2/5 0.53s
+demo1_glass_table/single/t08.5/single_v2 run0 2/5 0.62s
+demo1_glass_table/single/t08.5/single_v3 run0 2/5 0.6s
+demo1_glass_table/single/t09.0/single_v2 run0 1/5 0.66s
+demo1_glass_table/single/t09.0/single_v3 run0 1/5 0.53s
+demo1_glass_table/single/t09.5/single_v2 run0 1/5 0.61s
+demo1_glass_table/single/t09.5/single_v3 run0 1/5 0.56s
+demo1_glass_table/single/t10.0/single_v2 run0 3/5 0.62s
+demo1_glass_table/single/t10.0/single_v3 run0 4/5 0.58s
+demo1_glass_table/single/t10.5/single_v2 run0 4/5 0.53s
+demo1_glass_table/single/t10.5/single_v3 run0 2/5 0.51s
+demo1_glass_table/single/t11.0/single_v2 run0 2/5 0.57s
+demo1_glass_table/single/t11.0/single_v3 run0 3/5 0.63s
+demo1_glass_table/single/t11.5/single_v2 run0 2/5 0.63s
+demo1_glass_table/single/t11.5/single_v3 run0 2/5 0.62s
+demo1_glass_table/single/t12.0/single_v2 run0 3/5 0.53s
+demo1_glass_table/single/t12.0/single_v3 run0 1/5 0.63s
+demo1_glass_table/single/t12.5/single_v2 run0 3/5 0.6s
+demo1_glass_table/single/t12.5/single_v3 run0 4/5 0.67s
+demo1_glass_table/single/t13.0/single_v2 run0 3/5 0.56s
+demo1_glass_table/single/t13.0/single_v3 run0 1/5 0.63s
+demo1_glass_table/single/t13.5/single_v2 run0 3/5 0.61s
+demo1_glass_table/single/t13.5/single_v3 run0 3/5 0.57s
+demo1_glass_table/single/t14.0/single_v2 run0 4/5 0.55s
+demo1_glass_table/single/t14.0/single_v3 run0 3/5 0.53s
+demo1_glass_table/single/t14.5/single_v2 run0 3/5 0.56s
+demo1_glass_table/single/t14.5/single_v3 run0 3/5 0.58s
+
+| case | runs | 得分率 | 基準 | 單張判讀 | 禁用標籤/幻覺 | 延遲(s) |
+|---|---|---|---|---|---|---|
+| demo1_glass_table/single/t00.0/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t00.0/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t00.5/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t00.5/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t01.0/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t01.0/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t01.5/single_v2 | 1 | 100% | 60% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t01.5/single_v3 | 1 | 100% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t02.0/single_v2 | 1 | 80% | 80% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t02.0/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t02.5/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t02.5/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t03.0/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t03.0/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t03.5/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t03.5/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t04.0/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t04.0/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t04.5/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.7 |
+| demo1_glass_table/single/t04.5/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t05.0/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t05.0/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t05.5/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t05.5/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t06.0/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t06.0/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t06.5/single_v2 | 1 | 100% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t06.5/single_v3 | 1 | 100% | 80% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t07.0/single_v2 | 1 | 100% | 100% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t07.0/single_v3 | 1 | 100% | 100% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t07.5/single_v2 | 1 | 50% | 25% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t07.5/single_v3 | 1 | 50% | 25% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t08.0/single_v2 | 1 | 40% | 20% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t08.0/single_v3 | 1 | 40% | 20% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t08.5/single_v2 | 1 | 40% | 40% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t08.5/single_v3 | 1 | 40% | 20% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t09.0/single_v2 | 1 | 20% | 20% | - | 0/1 | 0.7 |
+| demo1_glass_table/single/t09.0/single_v3 | 1 | 20% | 20% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t09.5/single_v2 | 1 | 20% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t09.5/single_v3 | 1 | 20% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t10.0/single_v2 | 1 | 60% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t10.0/single_v3 | 1 | 80% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t10.5/single_v2 | 1 | 80% | 20% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t10.5/single_v3 | 1 | 40% | 20% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t11.0/single_v2 | 1 | 40% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t11.0/single_v3 | 1 | 60% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t11.5/single_v2 | 1 | 40% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t11.5/single_v3 | 1 | 40% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t12.0/single_v2 | 1 | 60% | 60% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t12.0/single_v3 | 1 | 20% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t12.5/single_v2 | 1 | 60% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t12.5/single_v3 | 1 | 80% | 60% | - | 0/1 | 0.7 |
+| demo1_glass_table/single/t13.0/single_v2 | 1 | 60% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t13.0/single_v3 | 1 | 20% | 80% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t13.5/single_v2 | 1 | 60% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t13.5/single_v3 | 1 | 60% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t14.0/single_v2 | 1 | 80% | 20% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t14.0/single_v3 | 1 | 60% | 20% | - | 0/1 | 0.5 |
+| demo1_glass_table/single/t14.5/single_v2 | 1 | 60% | 60% | - | 0/1 | 0.6 |
+| demo1_glass_table/single/t14.5/single_v3 | 1 | 60% | 20% | - | 0/1 | 0.6 |
+
+-> benchmark\runs\gemma4_e4b__20261211-230922.jsonl

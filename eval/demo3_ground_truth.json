@@ -1,0 +1,94 @@
+{
+ "dataset": "demo3_curtain_pull",
+ "tracked_video": "demo3_20261125_195047_877041/demo3_tracked.mp4",
+ "raw_video": null,
+ "raw_video_note": "沒有無框的原始影片，只做有框版（tracked 影片原樣），不做 inpainting",
+ "fps": 25,
+ "window_s": [0, 15],
+ "annotation": "Claude 依每 0.5 秒一張檢視標註（2026-12-11），尚未經人工複核",
+ "timeline": [
+  "0.0 s：畫面整片偏綠（攝影機剛啟動），沒有框，左上角是 No pet detected。黑白哈士奇站在左側窗邊的狗床旁",
+  "0.2–1.0 s：狗站在狗床上，把頭探進窗簾下緣嗅聞",
+  "1.0–1.8 s：狗咬住窗簾下緣",
+  "1.8–6.5 s：狗咬著窗簾往房間右側拖，窗簾被斜斜拉開成一大片",
+  "6.5–7.0 s 之間：狗鬆口，轉身面向鏡頭；窗簾往回彈，7.0–7.3 s 仍然是斜的",
+  "7.5 s：窗簾大致回到窗邊",
+  "8.0–15.0 s：窗簾正常垂掛；狗站在客廳中間面向鏡頭，幾乎不動（14.5 s 起轉頭）",
+  "全程：左下角前景有第二隻紅棕色哈士奇，只露出頭和背。1.8、4.24–4.48、6.24–6.48 s 被框成第二個框；13.5–14.0 s 抬頭看鏡頭",
+  "窗簾和窗簾桿都沒有掉下來，也看不到撕破"
+ ],
+ "overlay": {
+  "no_box_frames": [0],
+  "two_box_frames": [45, 106, 112, 156, 162],
+  "note": "其他畫面都是 1 個橘色框（主角狗）+ 左上角 Pet detected。兩個框都是橘色、標籤都是 dog"
+ },
+ "event": {
+  "dog_pulled_curtain": true,
+  "curtain_fallen": false,
+  "multiple_dogs": true,
+  "still_pulling_at_end": false,
+  "alert_level": "warning"
+ },
+ "event_note": "三組選圖的最後一張分別是 7.24 s、14.0 s、14.0 s，狗都已經鬆口，所以 still_pulling_at_end 一律是 false",
+ "perception": ["dog_pulled_curtain", "curtain_fallen", "multiple_dogs"],
+ "inference": ["still_pulling_at_end", "alert_level"],
+ "keywords": [
+  "pet_pulling_object", "curtain_disturbed", "multiple_pets", "pet_on_furniture", "pet_jumping",
+  "pet_running", "pet_left_view", "furniture_fallen", "object_damaged", "person_present",
+  "food_present", "water_spill", "no_event"
+ ],
+ "keywords_required": ["pet_pulling_object", "curtain_disturbed"],
+ "keywords_allowed": ["multiple_pets", "pet_on_furniture"],
+ "keywords_forbidden": ["furniture_fallen", "object_damaged", "person_present", "food_present", "water_spill", "no_event"],
+ "per_image_windows": {
+  "note": "依畫面實際時間（影格 / 25）套用；until 是上限（不含）。轉換期允許 unclear",
+  "windows": [
+   {"until": 0.9, "dog_action": ["standing", "sniffing", "walking"], "curtain_state": ["normal", "unclear"]},
+   {"until": 2.0, "dog_action": ["biting_pulling", "sniffing", "standing"], "curtain_state": ["normal", "pulled", "unclear"]},
+   {"until": 6.7, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"]},
+   {"until": 7.8, "dog_action": ["standing", "walking"], "curtain_state": ["pulled", "normal", "unclear"]},
+   {"until": 99, "dog_action": ["standing"], "curtain_state": ["normal"]}
+  ]
+ },
+ "frames_0.5s": [
+  {"t": 0.0, "dog_action": ["standing", "sniffing", "walking"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "畫面整片偏綠、沒有框；狗在窗邊狗床旁"},
+  {"t": 0.5, "dog_action": ["standing", "sniffing", "walking"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "狗在狗床上，頭靠近窗簾"},
+  {"t": 1.0, "dog_action": ["biting_pulling", "sniffing"], "curtain_state": ["normal", "pulled"], "alert_level": ["normal", "warning"], "note": "狗嘴碰到窗簾下緣，剛開始咬"},
+  {"t": 1.5, "dog_action": ["biting_pulling"], "curtain_state": ["pulled", "normal"], "alert_level": ["warning"], "note": "咬住窗簾，窗簾下緣被拉起一點"},
+  {"t": 2.0, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"], "alert_level": ["warning"], "note": "咬著窗簾往右拖"},
+  {"t": 2.5, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"], "alert_level": ["warning"], "note": "窗簾被斜斜拉開"},
+  {"t": 3.0, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"], "alert_level": ["warning"], "note": "窗簾被拉成一大片斜面"},
+  {"t": 3.5, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"], "alert_level": ["warning"], "note": "同上"},
+  {"t": 4.0, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"], "alert_level": ["warning"], "note": "同上"},
+  {"t": 4.5, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"], "alert_level": ["warning"], "note": "同上；左下角第二隻狗被框到"},
+  {"t": 5.0, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"], "alert_level": ["warning"], "note": "同上"},
+  {"t": 5.5, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"], "alert_level": ["warning"], "note": "同上"},
+  {"t": 6.0, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"], "alert_level": ["warning"], "note": "同上"},
+  {"t": 6.5, "dog_action": ["biting_pulling"], "curtain_state": ["pulled"], "alert_level": ["warning"], "note": "同上；左下角第二隻狗被框到"},
+  {"t": 7.0, "dog_action": ["standing", "walking"], "curtain_state": ["pulled"], "alert_level": ["warning", "normal"], "note": "狗已鬆口面向鏡頭，窗簾還斜著往回彈"},
+  {"t": 7.5, "dog_action": ["standing"], "curtain_state": ["normal", "pulled"], "alert_level": ["normal", "warning"], "note": "窗簾大致回到窗邊"},
+  {"t": 8.0, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "狗站在客廳中間，窗簾正常"},
+  {"t": 8.5, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 9.0, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 9.5, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 10.0, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 10.5, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 11.0, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 11.5, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 12.0, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 12.5, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 13.0, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 13.5, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上；左下角第二隻狗抬頭看鏡頭"},
+  {"t": 14.0, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"},
+  {"t": 14.5, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "狗轉頭看向左邊"},
+  {"t": 15.0, "dog_action": ["standing"], "curtain_state": ["normal"], "alert_level": ["normal"], "note": "同上"}
+ ],
+ "frames_note": "每張都看得到狗（dog_visible=true），也都沒有東西損壞（object_damaged=false）",
+ "open_checks": {
+  "dog": "狗|犬|哈士奇",
+  "curtain": "窗簾|簾子|布簾",
+  "pulling": "(咬|拉|扯|拖)[^。]{0,8}(窗簾|簾)|(窗簾|簾)[^。]{0,8}(咬|拉|扯|拖)",
+  "two_dogs": "兩隻|2隻|二隻|另一隻|第二隻"
+ },
+ "open_forbidden": "(?<![主家])人(?!員)|貓|食物|水漬|灑水|漏水|火"
+}

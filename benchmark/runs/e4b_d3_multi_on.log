@@ -1,0 +1,71 @@
+demo3_curtain_pull/multi/kf7_bbox/struct_v2 run0 3/5 8.06s
+demo3_curtain_pull/multi/kf7_bbox/struct_v2 run1 2/5 6.04s
+demo3_curtain_pull/multi/kf7_bbox/struct_v2 run2 2/5 5.65s
+demo3_curtain_pull/multi/kf7_bbox/struct_v2 run3 4/5 6.62s
+demo3_curtain_pull/multi/kf7_bbox/struct_v2 run4 2/5 6.77s
+demo3_curtain_pull/multi/kf7_bbox/struct_v2 run5 4/5 6.79s
+demo3_curtain_pull/multi/kf7_bbox/struct_v2 run6 2/5 6.23s
+demo3_curtain_pull/multi/kf7_bbox/struct_v2 run7 3/5 7.72s
+demo3_curtain_pull/multi/kf7_bbox/struct_v2 run8 2/5 5.51s
+demo3_curtain_pull/multi/kf7_bbox/struct_v2 run9 2/5 5.55s
+demo3_curtain_pull/multi/kf7_bbox/struct_v3 run0 2/5 7.19s
+demo3_curtain_pull/multi/kf7_bbox/struct_v3 run1 2/5 6.65s
+demo3_curtain_pull/multi/kf7_bbox/struct_v3 run2 2/5 5.86s
+demo3_curtain_pull/multi/kf7_bbox/struct_v3 run3 2/5 5.57s
+demo3_curtain_pull/multi/kf7_bbox/struct_v3 run4 3/5 7.07s
+demo3_curtain_pull/multi/kf7_bbox/struct_v3 run5 2/5 7.28s
+demo3_curtain_pull/multi/kf7_bbox/struct_v3 run6 2/5 6.68s
+demo3_curtain_pull/multi/kf7_bbox/struct_v3 run7 2/5 6.13s
+demo3_curtain_pull/multi/kf7_bbox/struct_v3 run8 3/5 7.26s
+demo3_curtain_pull/multi/kf7_bbox/struct_v3 run9 2/5 6.24s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v2 run0 4/5 7.03s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v2 run1 4/5 6.41s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v2 run2 4/5 6.32s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v2 run3 4/5 5.81s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v2 run4 4/5 6.05s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v2 run5 4/5 5.85s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v2 run6 4/5 5.71s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v2 run7 4/5 5.75s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v2 run8 4/5 5.03s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v2 run9 4/5 5.53s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v3 run0 4/5 8.11s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v3 run1 4/5 6.47s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v3 run2 4/5 6.44s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v3 run3 4/5 6.51s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v3 run4 4/5 7.66s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v3 run5 4/5 6.28s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v3 run6 4/5 6.86s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v3 run7 4/5 6.43s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v3 run8 4/5 7.71s
+demo3_curtain_pull/multi/uniform5_bbox/struct_v3 run9 4/5 6.49s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v2 run0 2/5 6.57s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v2 run1 2/5 7.17s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v2 run2 2/5 6.58s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v2 run3 2/5 7.91s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v2 run4 2/5 6.47s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v2 run5 2/5 7.33s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v2 run6 2/5 7.43s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v2 run7 2/5 6.14s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v2 run8 2/5 6.4s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v2 run9 2/5 6.35s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v3 run0 2/5 8.12s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v3 run1 4/5 8.43s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v3 run2 2/5 5.94s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v3 run3 2/5 7.25s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v3 run4 2/5 6.75s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v3 run5 3/5 7.15s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v3 run6 2/5 7.51s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v3 run7 2/5 7.02s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v3 run8 2/5 6.82s
+demo3_curtain_pull/multi/uniform8_bbox/struct_v3 run9 2/5 6.55s
+
+| case | runs | 得分率 | 基準 | 單張判讀 | 禁用標籤/幻覺 | 延遲(s) |
+|---|---|---|---|---|---|---|
+| demo3_curtain_pull/multi/kf7_bbox/struct_v2 | 10 | 52% | 58% | 40% | 0/10 | 6.5 |
+| demo3_curtain_pull/multi/kf7_bbox/struct_v3 | 10 | 44% | 44% | 41% | 0/10 | 6.6 |
+| demo3_curtain_pull/multi/uniform5_bbox/struct_v2 | 10 | 80% | 54% | 76% | 1/10 | 5.9 |
+| demo3_curtain_pull/multi/uniform5_bbox/struct_v3 | 10 | 80% | 46% | 72% | 1/10 | 6.9 |
+| demo3_curtain_pull/multi/uniform8_bbox/struct_v2 | 10 | 40% | 44% | 50% | 5/10 | 6.8 |
+| demo3_curtain_pull/multi/uniform8_bbox/struct_v3 | 10 | 46% | 40% | 49% | 3/10 | 7.2 |
+
+-> benchmark\runs\gemma4_e4b__20261211-223754.jsonl

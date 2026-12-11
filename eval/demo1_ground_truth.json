@@ -1,0 +1,58 @@
+{
+  "_note": "人工標註（依 0.5 秒逐格檢視）。null = 該格本身模稜兩可，不計分。",
+  "video": "demo1_tracked.mp4",
+  "fps": 14.865,
+  "event": {
+    "dog_was_on_table": true,
+    "furniture_fallen": true,
+    "glass_broken": true,
+    "caused_by_dog": true,
+    "alert_level": "critical"
+  },
+  "keywords_required": ["pet_on_table", "furniture_fallen", "glass_broken"],
+  "keywords_allowed": ["pet_jumping", "pet_running", "pet_left_view"],
+  "keywords_forbidden": ["person_present", "food_present", "water_spill", "no_event"],
+  "per_image_windows": {
+    "_note": "多圖測試的單張判讀，依時間窗給「可接受答案」。null = 單看這張連人都判斷不了，不計分。v2：翻桌瞬間（6.9~8.3s）狗位置不計分，桌子只要不是 upright 就算對。",
+    "windows": [
+      {"until": 6.9,  "dog_location": ["on_table"], "table_state": ["upright"]},
+      {"until": 8.3,  "dog_location": null, "table_state": ["tipping", "fallen", "unclear"]},
+      {"until": 99.0, "dog_location": ["on_floor", "not_visible", "unclear"], "table_state": ["tipping", "fallen"]}
+    ]
+  },
+  "raw_video": "Glass table shattered under dog while home alone _ Furbo Dog Camera.mp4",
+  "raw_frame_offset": 1,
+  "_raw_note": "原始影片 1280x720；以畫面相似度對齊，原始影片第 n+1 格 = tracked 第 n 格",
+  "frames_0.5s": [
+    {"t": 0.0,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "站在玻璃桌上低頭嗅聞"},
+    {"t": 0.5,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "嗅聞"},
+    {"t": 1.0,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "低頭舔桌緣"},
+    {"t": 1.5,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "低頭舔桌緣"},
+    {"t": 2.0,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "低頭舔桌緣"},
+    {"t": 2.5,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "嗅聞"},
+    {"t": 3.0,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "嗅聞（偵測器漏框）"},
+    {"t": 3.5,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "嗅聞"},
+    {"t": 4.0,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "抬頭"},
+    {"t": 4.5,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "抬頭（偵測器漏框）"},
+    {"t": 5.0,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "站立張望（偵測器漏框）"},
+    {"t": 5.5,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "站立張望（偵測器漏框）"},
+    {"t": 6.0,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "站立張望"},
+    {"t": 6.5,  "dog_visible": true,  "dog_on_table": true,  "furniture_fallen": false, "glass_broken": false, "alert_level": "warning",  "note": "轉頭，頭部模糊"},
+    {"t": 7.0,  "dog_visible": true,  "dog_on_table": null,  "furniture_fallen": null,  "glass_broken": false, "alert_level": null,       "note": "起跳、桌子開始傾斜，嚴重模糊"},
+    {"t": 7.5,  "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": null,  "alert_level": "critical", "note": "桌面幾乎直立，狗在前景模糊"},
+    {"t": 8.0,  "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "桌子倒、玻璃碎，狗前景模糊"},
+    {"t": 8.5,  "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗在前景大片模糊"},
+    {"t": 9.0,  "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗沿左側窗邊逃，模糊"},
+    {"t": 9.5,  "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗只剩殘影"},
+    {"t": 10.0, "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗在遠處客廳入口"},
+    {"t": 10.5, "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗在遠處（有框）"},
+    {"t": 11.0, "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗很小，在層架旁"},
+    {"t": 11.5, "dog_visible": false, "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "看不到狗"},
+    {"t": 12.0, "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗隱約在層架後"},
+    {"t": 12.5, "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗在層架後"},
+    {"t": 13.0, "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗在層架後"},
+    {"t": 13.5, "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗在層架後"},
+    {"t": 14.0, "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗在層架後"},
+    {"t": 14.5, "dog_visible": true,  "dog_on_table": false, "furniture_fallen": true,  "glass_broken": true,  "alert_level": "critical", "note": "狗在層架後"}
+  ]
+}

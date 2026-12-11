@@ -1,0 +1,21 @@
+gemma4:e2b kf3_bbox       open         run0 score=1/4 2.08s err=None
+gemma4:e2b kf3_bbox       open         run1 score=1/4 1.52s err=None
+gemma4:e2b kf3_bbox       open         run2 score=1/4 1.66s err=None
+gemma4:e2b kf3_bbox       open         run3 score=1/4 1.62s err=None
+gemma4:e2b kf3_bbox       open         run4 score=1/4 2.38s err=None
+gemma4:e2b kf3_bbox       open         run5 score=1/4 1.46s err=None
+gemma4:e2b kf3_bbox       open         run6 score=1/4 1.67s err=None
+gemma4:e2b kf3_bbox       open         run7 score=1/4 2.36s err=None
+gemma4:e2b kf3_bbox       open         run8 score=1/4 2.07s err=None
+gemma4:e2b kf3_bbox       open         run9 score=1/4 2.08s err=None
+gemma4:e2b kf3_raw        open         run0 score=1/4 1.88s err=None
+gemma4:e2b kf3_raw        open         run1 score=1/4 2.98s err=None
+gemma4:e2b kf3_raw        open         run2 score=2/4 1.45s err=None
+gemma4:e2b kf3_raw        open         run3 score=1/4 1.67s err=None
+gemma4:e2b kf3_raw        open         run4 score=1/4 2.08s err=None
+gemma4:e2b kf3_raw        open         run5 score=2/4 2.24s err=None
+gemma4:e2b kf3_raw        open         run6 score=1/4 1.71s err=None
+gemma4:e2b kf3_raw        open         run7 score=1/4 2.91s err=None
+gemma4:e2b kf3_raw        open         run8 score=1/4 2.33s err=None
+gemma4:e2b kf3_raw        open         run9 score=1/4 1.86s err=None
+-> C:\Users\Sam\Desktop\EAI_test_ing\eval\results\multi_gemma4_e2b_open.jsonl

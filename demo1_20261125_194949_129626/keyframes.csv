@@ -1,0 +1,4 @@
+﻿frame_index,timestamp_seconds,min_bbox_iou,reason,detection_count
+0,0.000,,first_detection,1
+118,7.938,0.021836,bbox_iou_below_threshold,1
+153,10.293,0.000000,bbox_iou_below_threshold,1

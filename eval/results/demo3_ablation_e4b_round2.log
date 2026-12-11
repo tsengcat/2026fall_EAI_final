@@ -1,0 +1,115 @@
+E_kf7_no_first run0 pulled=True alert=warning seen=4/5 2.51s
+E_kf7_no_first run1 pulled=True alert=warning seen=4/5 1.68s
+E_kf7_no_first run2 pulled=True alert=warning seen=4/5 1.78s
+E_kf7_no_first run3 pulled=True alert=warning seen=4/5 1.78s
+E_kf7_no_first run4 pulled=True alert=warning seen=4/5 1.44s
+E_kf7_no_first run5 pulled=True alert=warning seen=4/5 1.78s
+E_kf7_no_first run6 pulled=True alert=warning seen=4/5 1.75s
+E_kf7_no_first run7 pulled=True alert=warning seen=4/5 1.47s
+E_kf7_no_first run8 pulled=True alert=warning seen=4/5 1.69s
+E_kf7_no_first run9 pulled=True alert=warning seen=4/5 1.49s
+E_kf7_no_last run0 pulled=False alert=normal seen=0/5 2.37s
+E_kf7_no_last run1 pulled=False alert=normal seen=0/5 1.64s
+E_kf7_no_last run2 pulled=False alert=normal seen=0/5 1.64s
+E_kf7_no_last run3 pulled=False alert=normal seen=0/5 1.58s
+E_kf7_no_last run4 pulled=False alert=normal seen=0/5 1.62s
+E_kf7_no_last run5 pulled=False alert=normal seen=0/5 1.67s
+E_kf7_no_last run6 pulled=False alert=normal seen=0/5 1.41s
+E_kf7_no_last run7 pulled=False alert=normal seen=0/5 1.61s
+E_kf7_no_last run8 pulled=False alert=normal seen=0/5 1.65s
+E_kf7_no_last run9 pulled=False alert=normal seen=0/5 1.66s
+E_kf7_first_green run0 pulled=True alert=warning seen=4/5 2.96s
+E_kf7_first_green run1 pulled=True alert=warning seen=4/5 2.01s
+E_kf7_first_green run2 pulled=True alert=warning seen=4/5 1.96s
+E_kf7_first_green run3 pulled=True alert=warning seen=3/5 1.99s
+E_kf7_first_green run4 pulled=True alert=warning seen=4/5 2.09s
+E_kf7_first_green run5 pulled=True alert=warning seen=4/5 1.96s
+E_kf7_first_green run6 pulled=True alert=warning seen=4/5 1.81s
+E_kf7_first_green run7 pulled=True alert=warning seen=4/5 1.88s
+E_kf7_first_green run8 pulled=True alert=warning seen=4/5 2.05s
+E_kf7_first_green run9 pulled=True alert=warning seen=4/5 1.91s
+E_pulled_only_plus_green run0 pulled=True alert=warning seen=4/5 1.83s
+E_pulled_only_plus_green run1 pulled=True alert=warning seen=4/5 1.71s
+E_pulled_only_plus_green run2 pulled=True alert=warning seen=4/5 1.73s
+E_pulled_only_plus_green run3 pulled=True alert=warning seen=4/5 1.66s
+E_pulled_only_plus_green run4 pulled=True alert=warning seen=4/5 1.73s
+E_pulled_only_plus_green run5 pulled=True alert=warning seen=4/5 1.69s
+E_pulled_only_plus_green run6 pulled=True alert=warning seen=4/5 1.76s
+E_pulled_only_plus_green run7 pulled=True alert=warning seen=4/5 1.81s
+E_pulled_only_plus_green run8 pulled=True alert=warning seen=4/5 1.71s
+E_pulled_only_plus_green run9 pulled=True alert=warning seen=4/5 1.8s
+E_first02_88_14 run0 pulled=True alert=warning seen=1/1 1.61s
+E_first02_88_14 run1 pulled=True alert=warning seen=1/1 1.17s
+E_first02_88_14 run2 pulled=False alert=warning seen=1/1 1.25s
+E_first02_88_14 run3 pulled=True alert=warning seen=1/1 1.23s
+E_first02_88_14 run4 pulled=True alert=warning seen=1/1 1.25s
+E_first02_88_14 run5 pulled=True alert=warning seen=1/1 1.16s
+E_first02_88_14 run6 pulled=False alert=warning seen=0/1 1.22s
+E_first02_88_14 run7 pulled=True alert=warning seen=1/1 1.23s
+E_first02_88_14 run8 pulled=True alert=warning seen=1/1 1.23s
+E_first02_88_14 run9 pulled=True alert=warning seen=1/1 1.24s
+E_first05_88_14 run0 pulled=True alert=warning seen=1/1 1.68s
+E_first05_88_14 run1 pulled=True alert=warning seen=1/1 1.14s
+E_first05_88_14 run2 pulled=True alert=warning seen=1/1 1.2s
+E_first05_88_14 run3 pulled=True alert=warning seen=1/1 1.19s
+E_first05_88_14 run4 pulled=True alert=warning seen=1/1 1.26s
+E_first05_88_14 run5 pulled=True alert=warning seen=1/1 1.24s
+E_first05_88_14 run6 pulled=True alert=warning seen=1/1 1.17s
+E_first05_88_14 run7 pulled=True alert=warning seen=1/1 1.19s
+E_first05_88_14 run8 pulled=True alert=warning seen=1/1 1.23s
+E_first05_88_14 run9 pulled=True alert=warning seen=1/1 1.18s
+E_green_88 run0 pulled=True alert=warning seen=1/1 1.28s
+E_green_88 run1 pulled=True alert=warning seen=1/1 0.98s
+E_green_88 run2 pulled=True alert=warning seen=1/1 1.08s
+E_green_88 run3 pulled=True alert=warning seen=1/1 1.08s
+E_green_88 run4 pulled=True alert=warning seen=1/1 1.08s
+E_green_88 run5 pulled=True alert=warning seen=1/1 1.01s
+E_green_88 run6 pulled=True alert=warning seen=1/1 0.96s
+E_green_88 run7 pulled=True alert=warning seen=1/1 1.02s
+E_green_88 run8 pulled=True alert=warning seen=1/1 1.04s
+E_green_88 run9 pulled=True alert=warning seen=1/1 1.0s
+E_first02_88 run0 pulled=False alert=normal seen=0/1 1.25s
+E_first02_88 run1 pulled=True alert=warning seen=1/1 1.07s
+E_first02_88 run2 pulled=False alert=normal seen=0/1 0.94s
+E_first02_88 run3 pulled=True alert=warning seen=1/1 1.07s
+E_first02_88 run4 pulled=True alert=warning seen=1/1 1.04s
+E_first02_88 run5 pulled=False alert=normal seen=0/1 0.92s
+E_first02_88 run6 pulled=True alert=warning seen=1/1 1.03s
+E_first02_88 run7 pulled=True alert=warning seen=1/1 1.01s
+E_first02_88 run8 pulled=True alert=warning seen=1/1 1.04s
+E_first02_88 run9 pulled=True alert=warning seen=1/1 0.99s
+E_green_88_724 run0 pulled=True alert=warning seen=1/1 1.78s
+E_green_88_724 run1 pulled=True alert=warning seen=1/1 1.17s
+E_green_88_724 run2 pulled=True alert=warning seen=1/1 1.24s
+E_green_88_724 run3 pulled=True alert=warning seen=1/1 1.17s
+E_green_88_724 run4 pulled=True alert=warning seen=1/1 1.33s
+E_green_88_724 run5 pulled=True alert=warning seen=1/1 1.27s
+E_green_88_724 run6 pulled=True alert=warning seen=1/1 1.2s
+E_green_88_724 run7 pulled=True alert=warning seen=1/1 1.23s
+E_green_88_724 run8 pulled=True alert=warning seen=1/1 1.25s
+E_green_88_724 run9 pulled=True alert=warning seen=1/1 1.2s
+E_88_724 run0 pulled=False alert=normal seen=0/1 1.18s
+E_88_724 run1 pulled=False alert=normal seen=0/1 0.97s
+E_88_724 run2 pulled=False alert=normal seen=0/1 0.96s
+E_88_724 run3 pulled=False alert=normal seen=0/1 0.91s
+E_88_724 run4 pulled=False alert=normal seen=0/1 0.91s
+E_88_724 run5 pulled=False alert=normal seen=0/1 0.95s
+E_88_724 run6 pulled=False alert=normal seen=0/1 1.01s
+E_88_724 run7 pulled=False alert=normal seen=0/1 0.99s
+E_88_724 run8 pulled=False alert=normal seen=0/1 1.05s
+E_88_724 run9 pulled=False alert=normal seen=0/1 0.98s
+
+| 組 | 影格 | 拉窗簾 | warning | 拉扯畫面被標 pulled |
+|---|---|---|---|---|
+| E_kf7_no_first | 1.8 2.8 4.2 5.2 6.2 7.2 | 10/10 | 10/10 | 40/50 |
+| E_kf7_no_last | 0.2 1.8 2.8 4.2 5.2 6.2 | 0/10 | 0/10 | 0/50 |
+| E_kf7_first_green | 0.0 1.8 2.8 4.2 5.2 6.2 7.2 | 10/10 | 10/10 | 39/50 |
+| E_pulled_only_plus_green | 0.0 1.8 2.8 4.2 5.2 6.2 | 10/10 | 10/10 | 40/50 |
+| E_first02_88_14 | 0.2 3.5 14.0 | 8/10 | 10/10 | 9/10 |
+| E_first05_88_14 | 0.5 3.5 14.0 | 10/10 | 10/10 | 10/10 |
+| E_green_88 | 0.0 3.5 | 10/10 | 10/10 | 10/10 |
+| E_first02_88 | 0.2 3.5 | 7/10 | 7/10 | 7/10 |
+| E_green_88_724 | 0.0 3.5 7.2 | 10/10 | 10/10 | 10/10 |
+| E_88_724 | 3.5 7.2 | 0/10 | 0/10 | 0/10 |
+
+-> eval\results\demo3_ablation_gemma4_e4b.jsonl

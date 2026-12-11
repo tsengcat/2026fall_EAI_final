@@ -1,0 +1,203 @@
+demo1_glass_table/multi/kf3_bbox/struct_v2 run0 1/5 1.49s
+demo1_glass_table/multi/kf3_bbox/struct_v2 run1 1/5 1.12s
+demo1_glass_table/multi/kf3_bbox/struct_v2 run2 1/5 1.12s
+demo1_glass_table/multi/kf3_bbox/struct_v2 run3 1/5 1.1s
+demo1_glass_table/multi/kf3_bbox/struct_v2 run4 1/5 1.11s
+demo1_glass_table/multi/kf3_bbox/struct_v2 run5 5/5 1.34s
+demo1_glass_table/multi/kf3_bbox/struct_v2 run6 4/5 1.17s
+demo1_glass_table/multi/kf3_bbox/struct_v2 run7 4/5 1.17s
+demo1_glass_table/multi/kf3_bbox/struct_v2 run8 1/5 1.06s
+demo1_glass_table/multi/kf3_bbox/struct_v2 run9 5/5 1.23s
+demo1_glass_table/multi/kf3_bbox/struct_v3 run0 1/5 1.55s
+demo1_glass_table/multi/kf3_bbox/struct_v3 run1 1/5 1.18s
+demo1_glass_table/multi/kf3_bbox/struct_v3 run2 1/5 1.12s
+demo1_glass_table/multi/kf3_bbox/struct_v3 run3 1/5 1.16s
+demo1_glass_table/multi/kf3_bbox/struct_v3 run4 1/5 1.14s
+demo1_glass_table/multi/kf3_bbox/struct_v3 run5 1/5 1.06s
+demo1_glass_table/multi/kf3_bbox/struct_v3 run6 1/5 1.23s
+demo1_glass_table/multi/kf3_bbox/struct_v3 run7 5/5 1.2s
+demo1_glass_table/multi/kf3_bbox/struct_v3 run8 4/5 1.11s
+demo1_glass_table/multi/kf3_bbox/struct_v3 run9 1/5 1.09s
+demo1_glass_table/multi/kf3_bbox/open run0 3/4 4.33s
+demo1_glass_table/multi/kf3_bbox/open run1 2/4 3.71s
+demo1_glass_table/multi/kf3_bbox/open run2 1/4 2.52s
+demo1_glass_table/multi/kf3_bbox/open run3 3/4 4.0s
+demo1_glass_table/multi/kf3_bbox/open run4 2/4 2.74s
+demo1_glass_table/multi/kf3_bbox/open run5 1/4 2.92s
+demo1_glass_table/multi/kf3_bbox/open run6 2/4 4.06s
+demo1_glass_table/multi/kf3_bbox/open run7 1/4 4.17s
+demo1_glass_table/multi/kf3_bbox/open run8 1/4 3.71s
+demo1_glass_table/multi/kf3_bbox/open run9 2/4 2.17s
+demo1_glass_table/multi/kf3_raw/struct_v2 run0 5/5 1.42s
+demo1_glass_table/multi/kf3_raw/struct_v2 run1 5/5 1.17s
+demo1_glass_table/multi/kf3_raw/struct_v2 run2 5/5 1.1s
+demo1_glass_table/multi/kf3_raw/struct_v2 run3 5/5 1.19s
+demo1_glass_table/multi/kf3_raw/struct_v2 run4 5/5 1.26s
+demo1_glass_table/multi/kf3_raw/struct_v2 run5 5/5 1.19s
+demo1_glass_table/multi/kf3_raw/struct_v2 run6 5/5 1.19s
+demo1_glass_table/multi/kf3_raw/struct_v2 run7 5/5 1.18s
+demo1_glass_table/multi/kf3_raw/struct_v2 run8 5/5 1.11s
+demo1_glass_table/multi/kf3_raw/struct_v2 run9 5/5 1.1s
+demo1_glass_table/multi/kf3_raw/struct_v3 run0 4/5 1.6s
+demo1_glass_table/multi/kf3_raw/struct_v3 run1 5/5 1.08s
+demo1_glass_table/multi/kf3_raw/struct_v3 run2 5/5 1.35s
+demo1_glass_table/multi/kf3_raw/struct_v3 run3 5/5 1.24s
+demo1_glass_table/multi/kf3_raw/struct_v3 run4 5/5 1.17s
+demo1_glass_table/multi/kf3_raw/struct_v3 run5 5/5 1.29s
+demo1_glass_table/multi/kf3_raw/struct_v3 run6 5/5 1.24s
+demo1_glass_table/multi/kf3_raw/struct_v3 run7 4/5 1.21s
+demo1_glass_table/multi/kf3_raw/struct_v3 run8 5/5 1.1s
+demo1_glass_table/multi/kf3_raw/struct_v3 run9 4/5 1.15s
+demo1_glass_table/multi/kf3_raw/open run0 3/4 4.1s
+demo1_glass_table/multi/kf3_raw/open run1 0/4 3.31s
+demo1_glass_table/multi/kf3_raw/open run2 3/4 2.61s
+demo1_glass_table/multi/kf3_raw/open run3 3/4 3.06s
+demo1_glass_table/multi/kf3_raw/open run4 2/4 3.02s
+demo1_glass_table/multi/kf3_raw/open run5 3/4 2.92s
+demo1_glass_table/multi/kf3_raw/open run6 1/4 2.67s
+demo1_glass_table/multi/kf3_raw/open run7 2/4 4.14s
+demo1_glass_table/multi/kf3_raw/open run8 1/4 2.79s
+demo1_glass_table/multi/kf3_raw/open run9 2/4 3.77s
+demo1_glass_table/multi/uniform5_bbox/struct_v2 run0 5/5 2.15s
+demo1_glass_table/multi/uniform5_bbox/struct_v2 run1 5/5 1.48s
+demo1_glass_table/multi/uniform5_bbox/struct_v2 run2 5/5 1.51s
+demo1_glass_table/multi/uniform5_bbox/struct_v2 run3 5/5 1.55s
+demo1_glass_table/multi/uniform5_bbox/struct_v2 run4 5/5 1.45s
+demo1_glass_table/multi/uniform5_bbox/struct_v2 run5 5/5 1.48s
+demo1_glass_table/multi/uniform5_bbox/struct_v2 run6 5/5 1.45s
+demo1_glass_table/multi/uniform5_bbox/struct_v2 run7 5/5 1.5s
+demo1_glass_table/multi/uniform5_bbox/struct_v2 run8 5/5 1.5s
+demo1_glass_table/multi/uniform5_bbox/struct_v2 run9 5/5 1.55s
+demo1_glass_table/multi/uniform5_bbox/struct_v3 run0 5/5 2.2s
+demo1_glass_table/multi/uniform5_bbox/struct_v3 run1 5/5 1.55s
+demo1_glass_table/multi/uniform5_bbox/struct_v3 run2 5/5 1.52s
+demo1_glass_table/multi/uniform5_bbox/struct_v3 run3 5/5 1.53s
+demo1_glass_table/multi/uniform5_bbox/struct_v3 run4 5/5 1.59s
+demo1_glass_table/multi/uniform5_bbox/struct_v3 run5 5/5 1.55s
+demo1_glass_table/multi/uniform5_bbox/struct_v3 run6 5/5 1.5s
+demo1_glass_table/multi/uniform5_bbox/struct_v3 run7 5/5 1.46s
+demo1_glass_table/multi/uniform5_bbox/struct_v3 run8 5/5 1.55s
+demo1_glass_table/multi/uniform5_bbox/struct_v3 run9 5/5 1.53s
+demo1_glass_table/multi/uniform5_raw/struct_v2 run0 5/5 2.14s
+demo1_glass_table/multi/uniform5_raw/struct_v2 run1 5/5 1.53s
+demo1_glass_table/multi/uniform5_raw/struct_v2 run2 5/5 1.55s
+demo1_glass_table/multi/uniform5_raw/struct_v2 run3 5/5 1.47s
+demo1_glass_table/multi/uniform5_raw/struct_v2 run4 5/5 1.51s
+demo1_glass_table/multi/uniform5_raw/struct_v2 run5 5/5 1.57s
+demo1_glass_table/multi/uniform5_raw/struct_v2 run6 5/5 1.52s
+demo1_glass_table/multi/uniform5_raw/struct_v2 run7 5/5 1.47s
+demo1_glass_table/multi/uniform5_raw/struct_v2 run8 5/5 1.47s
+demo1_glass_table/multi/uniform5_raw/struct_v2 run9 5/5 1.47s
+demo1_glass_table/multi/uniform5_raw/struct_v3 run0 5/5 2.22s
+demo1_glass_table/multi/uniform5_raw/struct_v3 run1 5/5 1.54s
+demo1_glass_table/multi/uniform5_raw/struct_v3 run2 5/5 1.43s
+demo1_glass_table/multi/uniform5_raw/struct_v3 run3 5/5 1.51s
+demo1_glass_table/multi/uniform5_raw/struct_v3 run4 5/5 1.55s
+demo1_glass_table/multi/uniform5_raw/struct_v3 run5 5/5 1.58s
+demo1_glass_table/multi/uniform5_raw/struct_v3 run6 5/5 1.59s
+demo1_glass_table/multi/uniform5_raw/struct_v3 run7 5/5 1.52s
+demo1_glass_table/multi/uniform5_raw/struct_v3 run8 5/5 1.55s
+demo1_glass_table/multi/uniform5_raw/struct_v3 run9 5/5 1.51s
+demo1_glass_table/multi/uniform8_bbox/struct_v2 run0 5/5 2.1s
+demo1_glass_table/multi/uniform8_bbox/struct_v2 run1 5/5 2.0s
+demo1_glass_table/multi/uniform8_bbox/struct_v2 run2 5/5 2.04s
+demo1_glass_table/multi/uniform8_bbox/struct_v2 run3 5/5 2.05s
+demo1_glass_table/multi/uniform8_bbox/struct_v2 run4 5/5 2.04s
+demo1_glass_table/multi/uniform8_bbox/struct_v2 run5 5/5 1.72s
+demo1_glass_table/multi/uniform8_bbox/struct_v2 run6 5/5 2.03s
+demo1_glass_table/multi/uniform8_bbox/struct_v2 run7 5/5 1.65s
+demo1_glass_table/multi/uniform8_bbox/struct_v2 run8 5/5 2.07s
+demo1_glass_table/multi/uniform8_bbox/struct_v2 run9 5/5 2.04s
+demo1_glass_table/multi/uniform8_bbox/struct_v3 run0 5/5 3.04s
+demo1_glass_table/multi/uniform8_bbox/struct_v3 run1 5/5 1.96s
+demo1_glass_table/multi/uniform8_bbox/struct_v3 run2 5/5 1.77s
+demo1_glass_table/multi/uniform8_bbox/struct_v3 run3 5/5 2.07s
+demo1_glass_table/multi/uniform8_bbox/struct_v3 run4 5/5 2.07s
+demo1_glass_table/multi/uniform8_bbox/struct_v3 run5 5/5 2.14s
+demo1_glass_table/multi/uniform8_bbox/struct_v3 run6 5/5 1.74s
+demo1_glass_table/multi/uniform8_bbox/struct_v3 run7 5/5 2.04s
+demo1_glass_table/multi/uniform8_bbox/struct_v3 run8 5/5 2.08s
+demo1_glass_table/multi/uniform8_bbox/struct_v3 run9 5/5 2.03s
+demo1_glass_table/multi/uniform8_raw/struct_v2 run0 5/5 3.08s
+demo1_glass_table/multi/uniform8_raw/struct_v2 run1 5/5 1.95s
+demo1_glass_table/multi/uniform8_raw/struct_v2 run2 5/5 1.96s
+demo1_glass_table/multi/uniform8_raw/struct_v2 run3 5/5 2.04s
+demo1_glass_table/multi/uniform8_raw/struct_v2 run4 5/5 1.98s
+demo1_glass_table/multi/uniform8_raw/struct_v2 run5 5/5 2.01s
+demo1_glass_table/multi/uniform8_raw/struct_v2 run6 5/5 2.19s
+demo1_glass_table/multi/uniform8_raw/struct_v2 run7 5/5 2.07s
+demo1_glass_table/multi/uniform8_raw/struct_v2 run8 5/5 2.07s
+demo1_glass_table/multi/uniform8_raw/struct_v2 run9 5/5 2.05s
+demo1_glass_table/multi/uniform8_raw/struct_v3 run0 5/5 2.7s
+demo1_glass_table/multi/uniform8_raw/struct_v3 run1 5/5 2.0s
+demo1_glass_table/multi/uniform8_raw/struct_v3 run2 5/5 2.13s
+demo1_glass_table/multi/uniform8_raw/struct_v3 run3 5/5 1.93s
+demo1_glass_table/multi/uniform8_raw/struct_v3 run4 5/5 2.05s
+demo1_glass_table/multi/uniform8_raw/struct_v3 run5 5/5 2.08s
+demo1_glass_table/multi/uniform8_raw/struct_v3 run6 5/5 2.0s
+demo1_glass_table/multi/uniform8_raw/struct_v3 run7 5/5 2.02s
+demo1_glass_table/multi/uniform8_raw/struct_v3 run8 5/5 2.02s
+demo1_glass_table/multi/uniform8_raw/struct_v3 run9 5/5 2.03s
+demo1_glass_table/multi/kfctx8_bbox/struct_v2 run0 5/5 3.06s
+demo1_glass_table/multi/kfctx8_bbox/struct_v2 run1 5/5 2.07s
+demo1_glass_table/multi/kfctx8_bbox/struct_v2 run2 5/5 2.06s
+demo1_glass_table/multi/kfctx8_bbox/struct_v2 run3 5/5 2.12s
+demo1_glass_table/multi/kfctx8_bbox/struct_v2 run4 5/5 2.06s
+demo1_glass_table/multi/kfctx8_bbox/struct_v2 run5 2/5 2.0s
+demo1_glass_table/multi/kfctx8_bbox/struct_v2 run6 5/5 2.07s
+demo1_glass_table/multi/kfctx8_bbox/struct_v2 run7 5/5 2.03s
+demo1_glass_table/multi/kfctx8_bbox/struct_v2 run8 5/5 2.09s
+demo1_glass_table/multi/kfctx8_bbox/struct_v2 run9 2/5 2.2s
+demo1_glass_table/multi/kfctx8_bbox/struct_v3 run0 5/5 3.05s
+demo1_glass_table/multi/kfctx8_bbox/struct_v3 run1 5/5 2.04s
+demo1_glass_table/multi/kfctx8_bbox/struct_v3 run2 5/5 1.79s
+demo1_glass_table/multi/kfctx8_bbox/struct_v3 run3 5/5 2.1s
+demo1_glass_table/multi/kfctx8_bbox/struct_v3 run4 5/5 1.93s
+demo1_glass_table/multi/kfctx8_bbox/struct_v3 run5 5/5 2.04s
+demo1_glass_table/multi/kfctx8_bbox/struct_v3 run6 5/5 2.04s
+demo1_glass_table/multi/kfctx8_bbox/struct_v3 run7 5/5 1.74s
+demo1_glass_table/multi/kfctx8_bbox/struct_v3 run8 5/5 2.1s
+demo1_glass_table/multi/kfctx8_bbox/struct_v3 run9 5/5 2.07s
+demo1_glass_table/multi/kfctx8_raw/struct_v2 run0 5/5 3.04s
+demo1_glass_table/multi/kfctx8_raw/struct_v2 run1 5/5 2.04s
+demo1_glass_table/multi/kfctx8_raw/struct_v2 run2 5/5 2.04s
+demo1_glass_table/multi/kfctx8_raw/struct_v2 run3 5/5 2.1s
+demo1_glass_table/multi/kfctx8_raw/struct_v2 run4 5/5 2.08s
+demo1_glass_table/multi/kfctx8_raw/struct_v2 run5 5/5 1.97s
+demo1_glass_table/multi/kfctx8_raw/struct_v2 run6 5/5 2.01s
+demo1_glass_table/multi/kfctx8_raw/struct_v2 run7 5/5 1.72s
+demo1_glass_table/multi/kfctx8_raw/struct_v2 run8 5/5 2.05s
+demo1_glass_table/multi/kfctx8_raw/struct_v2 run9 5/5 1.99s
+demo1_glass_table/multi/kfctx8_raw/struct_v3 run0 5/5 3.03s
+demo1_glass_table/multi/kfctx8_raw/struct_v3 run1 5/5 2.11s
+demo1_glass_table/multi/kfctx8_raw/struct_v3 run2 5/5 2.08s
+demo1_glass_table/multi/kfctx8_raw/struct_v3 run3 5/5 1.98s
+demo1_glass_table/multi/kfctx8_raw/struct_v3 run4 5/5 2.05s
+demo1_glass_table/multi/kfctx8_raw/struct_v3 run5 5/5 2.02s
+demo1_glass_table/multi/kfctx8_raw/struct_v3 run6 5/5 2.05s
+demo1_glass_table/multi/kfctx8_raw/struct_v3 run7 5/5 2.02s
+demo1_glass_table/multi/kfctx8_raw/struct_v3 run8 5/5 2.08s
+demo1_glass_table/multi/kfctx8_raw/struct_v3 run9 5/5 2.06s
+
+| case | runs | 得分率 | 基準 | 單張判讀 | 禁用標籤/幻覺 | 延遲(s) |
+|---|---|---|---|---|---|---|
+| demo1_glass_table/multi/kf3_bbox/struct_v2 | 10 | 48% | 62% | 82% | 0/10 | 1.2 |
+| demo1_glass_table/multi/kf3_bbox/struct_v3 | 10 | 34% | 76% | 68% | 0/10 | 1.2 |
+| demo1_glass_table/multi/kf3_bbox/open | 10 | 45% | 25% | - | 5/10 | 3.4 |
+| demo1_glass_table/multi/kf3_raw/struct_v2 | 10 | 100% | 72% | 82% | 0/10 | 1.2 |
+| demo1_glass_table/multi/kf3_raw/struct_v3 | 10 | 94% | 80% | 90% | 0/10 | 1.2 |
+| demo1_glass_table/multi/kf3_raw/open | 10 | 50% | 30% | - | 3/10 | 3.2 |
+| demo1_glass_table/multi/uniform5_bbox/struct_v2 | 10 | 100% | 44% | 89% | 0/10 | 1.6 |
+| demo1_glass_table/multi/uniform5_bbox/struct_v3 | 10 | 100% | 36% | 93% | 0/10 | 1.6 |
+| demo1_glass_table/multi/uniform5_raw/struct_v2 | 10 | 100% | 22% | 86% | 0/10 | 1.6 |
+| demo1_glass_table/multi/uniform5_raw/struct_v3 | 10 | 100% | 26% | 82% | 0/10 | 1.6 |
+| demo1_glass_table/multi/uniform8_bbox/struct_v2 | 10 | 100% | 26% | 95% | 0/10 | 2.0 |
+| demo1_glass_table/multi/uniform8_bbox/struct_v3 | 10 | 100% | 26% | 95% | 0/10 | 2.1 |
+| demo1_glass_table/multi/uniform8_raw/struct_v2 | 10 | 100% | 20% | 75% | 0/10 | 2.1 |
+| demo1_glass_table/multi/uniform8_raw/struct_v3 | 10 | 100% | 22% | 75% | 0/10 | 2.1 |
+| demo1_glass_table/multi/kfctx8_bbox/struct_v2 | 10 | 88% | 30% | 79% | 0/10 | 2.2 |
+| demo1_glass_table/multi/kfctx8_bbox/struct_v3 | 10 | 100% | 46% | 64% | 0/10 | 2.1 |
+| demo1_glass_table/multi/kfctx8_raw/struct_v2 | 10 | 100% | 26% | 100% | 0/10 | 2.1 |
+| demo1_glass_table/multi/kfctx8_raw/struct_v3 | 10 | 100% | 44% | 100% | 0/10 | 2.1 |
+
+-> benchmark\runs\gemma4_e4b__20261211-224522.jsonl

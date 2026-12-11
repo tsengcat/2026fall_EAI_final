@@ -1,0 +1,28 @@
+# Python 虛擬環境
+.venv/
+venv/
+env/
+
+# Python 快取與建置產物
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# 機密設定
+.env
+.env.*
+
+# 編輯器 / IDE
+.vscode/
+.idea/
+
+# 作業系統雜檔
+Thumbs.db
+desktop.ini
+.DS_Store

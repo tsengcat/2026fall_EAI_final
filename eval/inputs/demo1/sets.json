@@ -1,0 +1,210 @@
+{
+ "kf3_bbox": [
+  {
+   "path": "inputs/demo1/kf3_bbox/01_t00.00.jpg",
+   "t": 0.0
+  },
+  {
+   "path": "inputs/demo1/kf3_bbox/02_t07.94.jpg",
+   "t": 7.94
+  },
+  {
+   "path": "inputs/demo1/kf3_bbox/03_t10.29.jpg",
+   "t": 10.29
+  }
+ ],
+ "kf3_raw": [
+  {
+   "path": "inputs/demo1/kf3_raw/01_t00.00.jpg",
+   "t": 0.0
+  },
+  {
+   "path": "inputs/demo1/kf3_raw/02_t07.94.jpg",
+   "t": 7.94
+  },
+  {
+   "path": "inputs/demo1/kf3_raw/03_t10.29.jpg",
+   "t": 10.29
+  }
+ ],
+ "uniform5_bbox": [
+  {
+   "path": "inputs/demo1/uniform5_bbox/01_t00.00.jpg",
+   "t": 0.0
+  },
+  {
+   "path": "inputs/demo1/uniform5_bbox/02_t03.50.jpg",
+   "t": 3.5
+  },
+  {
+   "path": "inputs/demo1/uniform5_bbox/03_t07.00.jpg",
+   "t": 7.0
+  },
+  {
+   "path": "inputs/demo1/uniform5_bbox/04_t10.49.jpg",
+   "t": 10.49
+  },
+  {
+   "path": "inputs/demo1/uniform5_bbox/05_t13.99.jpg",
+   "t": 13.99
+  }
+ ],
+ "uniform5_raw": [
+  {
+   "path": "inputs/demo1/uniform5_raw/01_t00.00.jpg",
+   "t": 0.0
+  },
+  {
+   "path": "inputs/demo1/uniform5_raw/02_t03.50.jpg",
+   "t": 3.5
+  },
+  {
+   "path": "inputs/demo1/uniform5_raw/03_t07.00.jpg",
+   "t": 7.0
+  },
+  {
+   "path": "inputs/demo1/uniform5_raw/04_t10.49.jpg",
+   "t": 10.49
+  },
+  {
+   "path": "inputs/demo1/uniform5_raw/05_t13.99.jpg",
+   "t": 13.99
+  }
+ ],
+ "uniform8_bbox": [
+  {
+   "path": "inputs/demo1/uniform8_bbox/01_t00.00.jpg",
+   "t": 0.0
+  },
+  {
+   "path": "inputs/demo1/uniform8_bbox/02_t02.02.jpg",
+   "t": 2.02
+  },
+  {
+   "path": "inputs/demo1/uniform8_bbox/03_t03.97.jpg",
+   "t": 3.97
+  },
+  {
+   "path": "inputs/demo1/uniform8_bbox/04_t05.99.jpg",
+   "t": 5.99
+  },
+  {
+   "path": "inputs/demo1/uniform8_bbox/05_t08.01.jpg",
+   "t": 8.01
+  },
+  {
+   "path": "inputs/demo1/uniform8_bbox/06_t10.02.jpg",
+   "t": 10.02
+  },
+  {
+   "path": "inputs/demo1/uniform8_bbox/07_t11.97.jpg",
+   "t": 11.97
+  },
+  {
+   "path": "inputs/demo1/uniform8_bbox/08_t13.99.jpg",
+   "t": 13.99
+  }
+ ],
+ "uniform8_raw": [
+  {
+   "path": "inputs/demo1/uniform8_raw/01_t00.00.jpg",
+   "t": 0.0
+  },
+  {
+   "path": "inputs/demo1/uniform8_raw/02_t02.02.jpg",
+   "t": 2.02
+  },
+  {
+   "path": "inputs/demo1/uniform8_raw/03_t03.97.jpg",
+   "t": 3.97
+  },
+  {
+   "path": "inputs/demo1/uniform8_raw/04_t05.99.jpg",
+   "t": 5.99
+  },
+  {
+   "path": "inputs/demo1/uniform8_raw/05_t08.01.jpg",
+   "t": 8.01
+  },
+  {
+   "path": "inputs/demo1/uniform8_raw/06_t10.02.jpg",
+   "t": 10.02
+  },
+  {
+   "path": "inputs/demo1/uniform8_raw/07_t11.97.jpg",
+   "t": 11.97
+  },
+  {
+   "path": "inputs/demo1/uniform8_raw/08_t13.99.jpg",
+   "t": 13.99
+  }
+ ],
+ "kfctx8_bbox": [
+  {
+   "path": "inputs/demo1/kfctx8_bbox/01_t00.00.jpg",
+   "t": 0.0
+  },
+  {
+   "path": "inputs/demo1/kfctx8_bbox/02_t00.47.jpg",
+   "t": 0.47
+  },
+  {
+   "path": "inputs/demo1/kfctx8_bbox/03_t07.47.jpg",
+   "t": 7.47
+  },
+  {
+   "path": "inputs/demo1/kfctx8_bbox/04_t07.94.jpg",
+   "t": 7.94
+  },
+  {
+   "path": "inputs/demo1/kfctx8_bbox/05_t08.41.jpg",
+   "t": 8.41
+  },
+  {
+   "path": "inputs/demo1/kfctx8_bbox/06_t09.82.jpg",
+   "t": 9.82
+  },
+  {
+   "path": "inputs/demo1/kfctx8_bbox/07_t10.29.jpg",
+   "t": 10.29
+  },
+  {
+   "path": "inputs/demo1/kfctx8_bbox/08_t10.76.jpg",
+   "t": 10.76
+  }
+ ],
+ "kfctx8_raw": [
+  {
+   "path": "inputs/demo1/kfctx8_raw/01_t00.00.jpg",
+   "t": 0.0
+  },
+  {
+   "path": "inputs/demo1/kfctx8_raw/02_t00.47.jpg",
+   "t": 0.47
+  },
+  {
+   "path": "inputs/demo1/kfctx8_raw/03_t07.47.jpg",
+   "t": 7.47
+  },
+  {
+   "path": "inputs/demo1/kfctx8_raw/04_t07.94.jpg",
+   "t": 7.94
+  },
+  {
+   "path": "inputs/demo1/kfctx8_raw/05_t08.41.jpg",
+   "t": 8.41
+  },
+  {
+   "path": "inputs/demo1/kfctx8_raw/06_t09.82.jpg",
+   "t": 9.82
+  },
+  {
+   "path": "inputs/demo1/kfctx8_raw/07_t10.29.jpg",
+   "t": 10.29
+  },
+  {
+   "path": "inputs/demo1/kfctx8_raw/08_t10.76.jpg",
+   "t": 10.76
+  }
+ ]
+}

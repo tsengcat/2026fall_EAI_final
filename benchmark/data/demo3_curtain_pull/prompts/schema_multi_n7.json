@@ -1,0 +1,104 @@
+{
+  "type": "object",
+  "properties": {
+    "per_image": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "properties": {
+          "index": {
+            "type": "integer"
+          },
+          "dog_visible": {
+            "type": "boolean"
+          },
+          "dog_action": {
+            "type": "string",
+            "enum": [
+              "biting_pulling",
+              "sniffing",
+              "standing",
+              "walking",
+              "running",
+              "jumping",
+              "lying",
+              "not_visible",
+              "unclear"
+            ]
+          },
+          "curtain_state": {
+            "type": "string",
+            "enum": [
+              "normal",
+              "pulled",
+              "fallen",
+              "unclear"
+            ]
+          }
+        },
+        "required": [
+          "index",
+          "dog_visible",
+          "dog_action",
+          "curtain_state"
+        ]
+      }
+    },
+    "dog_pulled_curtain": {
+      "type": "boolean"
+    },
+    "curtain_fallen": {
+      "type": "boolean"
+    },
+    "multiple_dogs": {
+      "type": "boolean"
+    },
+    "still_pulling_at_end": {
+      "type": "boolean"
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "pet_pulling_object",
+          "curtain_disturbed",
+          "multiple_pets",
+          "pet_on_furniture",
+          "pet_jumping",
+          "pet_running",
+          "pet_left_view",
+          "furniture_fallen",
+          "object_damaged",
+          "person_present",
+          "food_present",
+          "water_spill",
+          "no_event"
+        ]
+      }
+    },
+    "alert_level": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "warning",
+        "critical"
+      ]
+    },
+    "report": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "per_image",
+    "dog_pulled_curtain",
+    "curtain_fallen",
+    "multiple_dogs",
+    "still_pulling_at_end",
+    "keywords",
+    "alert_level",
+    "report"
+  ]
+}
