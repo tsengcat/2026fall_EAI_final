@@ -1,0 +1,49 @@
+after1 run0 {'furniture_fallen': True, 'glass_broken': True} img 1/1
+after1 run1 {'furniture_fallen': True, 'glass_broken': True} img 0/1
+after1 run2 {'furniture_fallen': True, 'glass_broken': True} img 1/1
+after1 run3 {'furniture_fallen': True, 'glass_broken': True} img 1/1
+after1 run4 {'furniture_fallen': False, 'glass_broken': True} img 1/1
+after1 run5 {'furniture_fallen': True, 'glass_broken': False} img 1/1
+after1 run6 {'furniture_fallen': True, 'glass_broken': True} img 1/1
+after1 run7 {'furniture_fallen': True, 'glass_broken': True} img 1/1
+after1 run8 {'furniture_fallen': False, 'glass_broken': False} img 0/1
+after1 run9 {'furniture_fallen': True, 'glass_broken': True} img 1/1
+ref_after1 run0 {'furniture_fallen': False, 'glass_broken': True} img 2/2
+ref_after1 run1 {'furniture_fallen': True, 'glass_broken': True} img 2/2
+ref_after1 run2 {'furniture_fallen': True, 'glass_broken': True} img 2/2
+ref_after1 run3 {'furniture_fallen': False, 'glass_broken': True} img 2/2
+ref_after1 run4 {'furniture_fallen': True, 'glass_broken': True} img 2/2
+ref_after1 run5 {'furniture_fallen': False, 'glass_broken': True} img 2/2
+ref_after1 run6 {'furniture_fallen': False, 'glass_broken': True} img 2/2
+ref_after1 run7 {'furniture_fallen': False, 'glass_broken': True} img 2/2
+ref_after1 run8 {'furniture_fallen': True, 'glass_broken': True} img 2/2
+ref_after1 run9 {'furniture_fallen': True, 'glass_broken': True} img 2/2
+after3 run0 {'furniture_fallen': True, 'glass_broken': True} img 3/3
+after3 run1 {'furniture_fallen': False, 'glass_broken': True} img 3/3
+after3 run2 {'furniture_fallen': True, 'glass_broken': True} img 3/3
+after3 run3 {'furniture_fallen': False, 'glass_broken': True} img 3/3
+after3 run4 {'furniture_fallen': False, 'glass_broken': True} img 2/3
+after3 run5 {'furniture_fallen': False, 'glass_broken': True} img 3/3
+after3 run6 {'furniture_fallen': True, 'glass_broken': True} img 3/3
+after3 run7 {'furniture_fallen': True, 'glass_broken': True} img 3/3
+after3 run8 {'furniture_fallen': True, 'glass_broken': True} img 3/3
+after3 run9 {'furniture_fallen': True, 'glass_broken': True} img 3/3
+ref_after3 run0 {'furniture_fallen': True, 'glass_broken': True} img 4/4
+ref_after3 run1 {'furniture_fallen': True, 'glass_broken': True} img 4/4
+ref_after3 run2 {'furniture_fallen': True, 'glass_broken': True} img 4/4
+ref_after3 run3 {'furniture_fallen': True, 'glass_broken': True} img 4/4
+ref_after3 run4 {'furniture_fallen': True, 'glass_broken': True} img 4/4
+ref_after3 run5 {'furniture_fallen': True, 'glass_broken': True} img 4/4
+ref_after3 run6 {'furniture_fallen': True, 'glass_broken': True} img 4/4
+ref_after3 run7 {'furniture_fallen': True, 'glass_broken': True} img 4/4
+ref_after3 run8 {'furniture_fallen': True, 'glass_broken': True} img 4/4
+ref_after3 run9 {'furniture_fallen': True, 'glass_broken': True} img 4/4
+
+| 組（gemma4:e4b） | 時間（秒） | 翻倒 | 玻璃碎 | 逐張桌子狀態 |
+|---|---|---|---|---|
+| after1 | 10.29 | 8/10 | 8/10 | 8/10 |
+| ref_after1 | 0.0、10.29 | 5/10 | 10/10 | 20/20 |
+| after3 | 10.29、11.97、13.99 | 6/10 | 10/10 | 29/30 |
+| ref_after3 | 0.0、10.29、11.97、13.99 | 10/10 | 10/10 | 40/40 |
+
+-> eval\results\demo1_ref_ablation_gemma4_e4b.jsonl

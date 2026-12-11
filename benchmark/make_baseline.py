@@ -2,6 +2,8 @@
 
 合併進既有的基準檔：同一個 case + think 模式會被這次的結果覆蓋，其他項目保留。
 
+加 --rescore 會用目前的 case 重新計分（不呼叫模型），例如 case 加了 derivation 之後補上「推導後」分數。
+
 範例：
     uv run python benchmark/make_baseline.py --out baselines/gemma4_e2b__demo1_glass_table.json \
         --runs runs/gemma4_e2b__20261211-205520.jsonl runs/gemma4_e2b__20261211-205719.jsonl
@@ -15,6 +17,8 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 BENCH = Path(__file__).resolve().parent
+sys.path.insert(0, str(BENCH))
+from run_benchmark import load_case_index, load_run_rows, score  # noqa: E402
 
 
 def mean(xs):
@@ -42,6 +46,11 @@ def aggregate(rows):
     img_n = sum(s.get("img_n", 0) for s in sc)
     if img_n:
         entry["per_image_acc"] = round(sum(s.get("img_ok", 0) for s in sc) / img_n, 3)
+    if any(s.get("derived") for s in sc):
+        # 程式推導：解析失敗的那幾次算 0 分
+        dv = [s.get("derived") or {"ok": 0, "n": 1, "detail": {}} for s in sc]
+        entry["derived_mean_ratio"] = mean(d["ok"] / d["n"] for d in dv)
+        entry["derived_field_hit_rate"] = {k: mean(d["detail"].get(k, False) for d in dv) for k in fields}
     return entry
 
 
@@ -49,16 +58,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", nargs="+", required=True, help="run_benchmark.py 的輸出（相對 benchmark/）")
     ap.add_argument("--out", required=True, help="基準檔（相對 benchmark/），不存在就新建")
+    ap.add_argument("--rescore", action="store_true", help="用目前的 case 重新計分（例如 case 新增了 derivation 之後）")
     args = ap.parse_args()
 
+    cases = load_case_index() if args.rescore else None
     groups = defaultdict(list)
     models = set()
     for p in args.runs:
-        for line in (BENCH / p).read_text(encoding="utf-8").splitlines():
-            if line.strip():
-                r = json.loads(line)
-                groups[(r["case_id"], r["think"])].append(r)
-                models.add(r["model"])
+        for r in load_run_rows(BENCH / p):
+            if cases is not None:
+                if r["case_id"] not in cases:
+                    continue
+                r["score"] = score(cases[r["case_id"]], r["content"])
+            groups[(r["case_id"], r["think"])].append(r)
+            models.add(r["model"])
 
     out = BENCH / args.out
     data = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {"model": ", ".join(sorted(models)), "cases": {}}

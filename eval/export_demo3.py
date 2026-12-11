@@ -33,11 +33,16 @@ SETS = {
     "kf7": [5, 45, 71, 106, 131, 156, 181],  # keyframes.csv 在前 15 秒內的 7 張（0.2–7.24 s）
     "uniform5": [0, 88, 175, 262, 350],  # 0, 3.5, 7.0, 10.5, 14.0 s（和 demo1 相同時間點）
     "uniform8": [0, 50, 100, 150, 200, 250, 300, 350],  # 每 2 秒一張
+    # 事件前參考畫面（片段第一格，0 s，窗簾還正常）+ keyframe。見 eval/demo3_kf7_ablation.md
+    "refkf8": [0, 5, 45, 71, 106, 131, 156, 181],  # 參考畫面 + 全部 7 張 keyframe
+    "refkf7": [0, 45, 71, 106, 131, 156, 181],  # 參考畫面取代第 1 張 keyframe（0.2 s first_detection）
 }
 SELECTION_DESC = {
     "kf7": "pipeline 在前 15 秒內的 7 張 keyframe（keyframes.csv）",
     "uniform5": "平均取樣 5 張（0、3.5、7、10.5、14 秒）",
     "uniform8": "每 2 秒取 1 張，共 8 張",
+    "refkf8": "事件前參考畫面（片段第一格 0 s）+ 7 張 keyframe，共 8 張",
+    "refkf7": "事件前參考畫面（0 s）取代第 1 張 keyframe（0.2 s），共 7 張",
 }
 
 ACTION = ["biting_pulling", "sniffing", "standing", "walking", "running", "jumping", "lying", "not_visible"]
@@ -123,6 +128,22 @@ SCHEMA_SINGLE = {
     "required": ["dog_visible", "dog_action", "curtain_state", "object_damaged", "alert_level", "report"],
 }
 
+# 程式推導：能從逐張答案推出的事件欄位（multiple_dogs 推不出來，沿用模型的答案）
+_PULLED = {"op": "or", "of": [{"op": "any", "where": {"curtain_state": ["pulled"]}},
+                              {"op": "any", "where": {"dog_action": ["biting_pulling"]}}]}
+_FALLEN = {"op": "any", "where": {"curtain_state": ["fallen"]}}
+DERIVATION = {
+    "note": "任一張窗簾 pulled 或狗 biting_pulling → 有拉；任一張 fallen → 掉下；最後一張 biting_pulling → 還在拉；"
+            "警報：掉下 critical、有拉 warning、否則 normal。multiple_dogs 沿用模型答案",
+    "rules": {
+        "dog_pulled_curtain": _PULLED,
+        "curtain_fallen": _FALLEN,
+        "still_pulling_at_end": {"op": "last", "where": {"dog_action": ["biting_pulling"]}},
+        "alert_level": {"op": "level", "levels": [["critical", _FALLEN], ["warning", _PULLED]], "default": "normal"},
+    },
+}
+
+
 # ---------------------------------------------------------------- ground truth
 
 
@@ -206,6 +227,7 @@ def build_cases():
                 "response_schema": schema_multi(len(imgs)),
                 "scoring": "accepted_values",
                 "ground_truth": multi_gt(ts),
+                "derivation": DERIVATION,
             })
         if base == "kf7":
             cases.append({

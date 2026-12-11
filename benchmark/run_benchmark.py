@@ -7,6 +7,7 @@
         --baseline baselines/gemma4_e2b__demo3_curtain_pull.json
 
 計分完全依 case 裡的 ground_truth，不需要改程式就能加入新影片的 case。
+case 有 derivation 時，另外算「推導後」分數：事件欄位改由程式從逐張答案推出（score 的 derived）。
 結果寫到 benchmark/runs/<model>__<時間>.jsonl。
 """
 
@@ -38,6 +39,26 @@ def load_cases(pattern, suite, filters):
     return cases
 
 
+def load_run_rows(path):
+    """讀 runs/*.jsonl。也接受 eval/results/multi_gemma4_e2b*.jsonl（demo1 v2 的舊格式，用 strategy 對應 case id）。"""
+    rows = []
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        r = json.loads(line)
+        if "case_id" not in r and "strategy" in r:
+            pname = {"struct": "struct_v2", "open": "open"}.get(r.get("prompt"))
+            if not pname:
+                continue
+            r = {**r, "case_id": f"demo1_glass_table/multi/{r['strategy']}/{pname}"}
+        rows.append(r)
+    return rows
+
+
+def load_case_index(pattern="cases/*.jsonl"):
+    return {c["id"]: c for c in load_cases(pattern, None, None)}
+
+
 def call_ollama(model, case, think, temperature, num_ctx):
     import ollama
 
@@ -61,6 +82,41 @@ def call_ollama(model, case, think, temperature, num_ctx):
     }
 
 
+def check(cond, per):
+    """推導規則裡的條件：any / all / last 比對逐張欄位，and / or 組合。"""
+    op = cond["op"]
+    if op in ("and", "or"):
+        vals = [check(c, per) for c in cond["of"]]
+        return all(vals) if op == "and" else any(vals)
+    match = lambda item: all(item.get(k) in v for k, v in cond["where"].items())
+    if op == "any":
+        return any(match(x) for x in per)
+    if op == "all":
+        return bool(per) and all(match(x) for x in per)
+    if op == "last":
+        return bool(per) and match(per[-1])
+    raise ValueError(op)
+
+
+def derive(rules, per):
+    """依 case 的 derivation.rules，從逐張答案推出事件欄位。"""
+    out = {}
+    for field, rule in rules.items():
+        if rule["op"] == "level":
+            out[field] = next((v for v, c in rule["levels"] if check(c, per)), rule["default"])
+        else:
+            out[field] = check(rule, per)
+    return out
+
+
+def score_fields(gt, fields, p):
+    detail = {k: p.get(k) in accepted for k, accepted in fields.items()}
+    res = {"ok": sum(detail.values()), "n": len(detail), "detail": detail}
+    for name, group in (gt.get("field_groups") or {}).items():
+        res[name] = sum(detail.get(f, False) for f in group)
+    return res
+
+
 def score(case, content):
     gt = case["ground_truth"]
     if case["scoring"] == "regex":
@@ -73,10 +129,11 @@ def score(case, content):
         p = json.loads(content)
     except json.JSONDecodeError:
         return {"ok": 0, "n": len(fields), "parse_fail": True}
-    detail = {k: p.get(k) in accepted for k, accepted in fields.items()}
-    res = {"ok": sum(detail.values()), "n": len(detail), "detail": detail, "parse_fail": False}
-    for name, group in (gt.get("field_groups") or {}).items():
-        res[name] = sum(detail.get(f, False) for f in group)
+    res = {**score_fields(gt, fields, p), "parse_fail": False}
+    if case.get("derivation"):
+        # 程式推導：能從逐張答案推出的事件欄位，用推導值取代模型自己填的值，其餘沿用模型的答案
+        d = derive(case["derivation"]["rules"], p.get("per_image") or [])
+        res["derived"] = {**score_fields(gt, fields, {**p, **d}), "values": d}
     if "per_image" in gt:
         per = p.get("per_image") or []
         ok = n = 0
@@ -101,8 +158,8 @@ def summarize(rows, baseline, think):
     for r in rows:
         g[r["case_id"]].append(r)
     key = "think_on" if think else "think_off"
-    print(f"\n| case | runs | 得分率 | 基準 | 單張判讀 | 禁用標籤/幻覺 | 延遲(s) |")
-    print("|---|---|---|---|---|---|---|")
+    print(f"\n| case | runs | 得分率 | 推導後 | 基準 | 單張判讀 | 禁用標籤/幻覺 | 延遲(s) |")
+    print("|---|---|---|---|---|---|---|---|")
     for cid, rs in g.items():
         sc = [r["score"] for r in rs]
         ratio = sum(s["ok"] / s["n"] for s in sc if s["n"]) / len(sc)
@@ -111,7 +168,9 @@ def summarize(rows, baseline, think):
         bad = sum(bool(s.get("forbidden")) for s in sc)
         lat = sum(r["wall_s"] for r in rs) / len(rs)
         b = ((baseline or {}).get(cid) or {}).get(key, {}).get("mean_ratio")
-        print(f"| {cid} | {len(rs)} | {ratio:.0%} | {'-' if b is None else f'{b:.0%}'} | "
+        dv = [s["derived"]["ok"] / s["derived"]["n"] for s in sc if s.get("derived")]
+        dr = f"{sum(dv) / len(sc):.0%}" if dv else "-"
+        print(f"| {cid} | {len(rs)} | {ratio:.0%} | {dr} | {'-' if b is None else f'{b:.0%}'} | "
               f"{f'{io / inn:.0%}' if inn else '-'} | {bad}/{len(rs)} | {lat:.1f} |")
 
 

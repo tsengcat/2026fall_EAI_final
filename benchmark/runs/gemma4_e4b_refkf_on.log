@@ -1,0 +1,49 @@
+demo3_curtain_pull/multi/refkf8_bbox/struct_v2 run0 4/5 9.03s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v2 run1 2/5 6.53s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v2 run2 4/5 6.64s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v2 run3 2/5 6.41s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v2 run4 3/5 6.63s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v2 run5 3/5 7.2s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v2 run6 3/5 7.11s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v2 run7 4/5 7.46s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v2 run8 3/5 8.28s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v2 run9 2/5 7.56s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v3 run0 2/5 9.43s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v3 run1 3/5 7.5s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v3 run2 3/5 8.63s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v3 run3 2/5 7.4s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v3 run4 4/5 6.93s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v3 run5 2/5 6.2s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v3 run6 3/5 7.62s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v3 run7 4/5 7.86s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v3 run8 2/5 7.2s
+demo3_curtain_pull/multi/refkf8_bbox/struct_v3 run9 3/5 9.38s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v2 run0 2/5 7.71s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v2 run1 3/5 7.5s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v2 run2 3/5 6.6s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v2 run3 4/5 7.16s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v2 run4 4/5 7.74s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v2 run5 4/5 7.47s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v2 run6 4/5 6.78s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v2 run7 4/5 6.82s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v2 run8 4/5 7.17s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v2 run9 4/5 7.89s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v3 run0 3/5 9.75s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v3 run1 2/5 6.33s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v3 run2 2/5 7.95s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v3 run3 2/5 7.34s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v3 run4 3/5 6.44s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v3 run5 2/5 6.62s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v3 run6 4/5 7.5s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v3 run7 4/5 6.15s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v3 run8 4/5 7.59s
+demo3_curtain_pull/multi/refkf7_bbox/struct_v3 run9 3/5 7.53s
+
+| case | runs | 得分率 | 基準 | 單張判讀 | 禁用標籤/幻覺 | 延遲(s) |
+|---|---|---|---|---|---|---|
+| demo3_curtain_pull/multi/refkf8_bbox/struct_v2 | 10 | 60% | - | 57% | 2/10 | 7.3 |
+| demo3_curtain_pull/multi/refkf8_bbox/struct_v3 | 10 | 56% | - | 52% | 0/10 | 7.8 |
+| demo3_curtain_pull/multi/refkf7_bbox/struct_v2 | 10 | 72% | - | 64% | 1/10 | 7.3 |
+| demo3_curtain_pull/multi/refkf7_bbox/struct_v3 | 10 | 58% | - | 59% | 1/10 | 7.3 |
+
+-> benchmark\runs\gemma4_e4b__20261212-000316.jsonl

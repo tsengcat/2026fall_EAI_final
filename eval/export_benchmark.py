@@ -63,6 +63,22 @@ SOURCE = {
 ANNOTATION = "Claude 依 0.5 秒逐格檢視標註（2026-12-11），尚未經人工複核"
 
 
+# 程式推導：能從逐張答案推出的事件欄位（glass_broken 推不出來，沿用模型的答案）
+# tipping 也算翻倒：逐張正解在桌子倒下後本來就接受 tipping（靜態圖分不出正在倒還是已經倒）
+_ON_TABLE = {"op": "any", "where": {"dog_location": ["on_table"]}}
+_FALLEN = {"op": "any", "where": {"table_state": ["tipping", "fallen"]}}
+DERIVATION = {
+    "note": "任一張 on_table → 狗上過桌；任一張 tipping 或 fallen → 翻倒；翻倒且上過桌 → 狗造成的；"
+            "警報：翻倒 critical、上過桌 warning、否則 normal。glass_broken 沿用模型答案",
+    "rules": {
+        "dog_was_on_table": _ON_TABLE,
+        "furniture_fallen": _FALLEN,
+        "caused_by_dog": {"op": "and", "of": [_FALLEN, _ON_TABLE]},
+        "alert_level": {"op": "level", "levels": [["critical", _FALLEN], ["warning", _ON_TABLE]], "default": "normal"},
+    },
+}
+
+
 def copy_img(src_rel, dst_rel):
     dst = DATA / dst_rel
     dst.parent.mkdir(parents=True, exist_ok=True)
@@ -143,6 +159,7 @@ def build_cases():
                 "response_schema": ge.schema_multi(len(imgs)),
                 "scoring": "accepted_values",
                 "ground_truth": multi_gt(ts),
+                "derivation": DERIVATION,
             })
         if base == "kf3":
             cases.append({
@@ -261,13 +278,14 @@ def main():
         json.dumps(ge.SCHEMA_SINGLE, ensure_ascii=False, indent=2), encoding="utf-8")
     shutil.copy2(EVAL / "demo1_ground_truth.json", DATA / "ground_truth_source.json")
 
-    # 合併：v2 的項目由 eval/results 重新產生；其他項目（例如 make_baseline.py 加入的 v3）保留
+    # 合併：基準檔裡已有的項目優先（可能已由 make_baseline.py --rescore 補上推導後分數）；
+    # eval/results 只用來補基準檔裡還沒有的 v2 項目
     new = build_baseline()
     if BASELINE.exists():
         old = json.loads(BASELINE.read_text(encoding="utf-8"))
         for cid, modes in old.get("cases", {}).items():
             for mode, entry in modes.items():
-                new["cases"].setdefault(cid, {}).setdefault(mode, entry)
+                new["cases"].setdefault(cid, {})[mode] = entry
         if old.get("merged_runs"):
             new["merged_runs"] = old["merged_runs"]
     BASELINE.write_text(json.dumps(new, ensure_ascii=False, indent=1), encoding="utf-8")

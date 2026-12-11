@@ -16,39 +16,67 @@
     "runs": 10,
     "mean_ratio": 0.62,
     "field_hit_rate": {
+     "alert_level": 0.8,
+     "caused_by_dog": 0.4,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.9,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.4,
-     "alert_level": 0.8
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.1,
+    "parse_fail_rate": 0.0,
     "latency_s": 0.95,
     "prompt_tokens": 1634.0,
     "gen_tokens": 262.4,
+    "temperature": null,
     "perception_mean": 1.9,
     "inference_mean": 1.2,
     "per_image_acc": 0.7,
-    "forbidden_kw_rate": 0.1,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.8,
+    "derived_field_hit_rate": {
+     "alert_level": 1.0,
+     "caused_by_dog": 1.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 1.0,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    },
    "think_on": {
     "runs": 10,
     "mean_ratio": 0.62,
     "field_hit_rate": {
+     "alert_level": 0.8,
+     "caused_by_dog": 0.5,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.8,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.5,
-     "alert_level": 0.8
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.3,
+    "parse_fail_rate": 0.0,
     "latency_s": 3.958,
     "prompt_tokens": 1636.0,
     "gen_tokens": 1211.2,
+    "temperature": null,
     "perception_mean": 1.8,
     "inference_mean": 1.3,
     "per_image_acc": 0.8,
-    "forbidden_kw_rate": 0.3,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.68,
+    "derived_field_hit_rate": {
+     "alert_level": 0.8,
+     "caused_by_dog": 0.8,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.8,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    }
   },
   "demo1_glass_table/multi/kf3_raw/struct_v2": {
@@ -56,39 +84,67 @@
     "runs": 10,
     "mean_ratio": 0.72,
     "field_hit_rate": {
+     "alert_level": 0.9,
+     "caused_by_dog": 0.7,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 1.0,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.7,
-     "alert_level": 0.9
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.3,
+    "parse_fail_rate": 0.0,
     "latency_s": 0.937,
     "prompt_tokens": 1634.0,
     "gen_tokens": 247.4,
+    "temperature": null,
     "perception_mean": 2.0,
     "inference_mean": 1.6,
     "per_image_acc": 0.78,
-    "forbidden_kw_rate": 0.3,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.8,
+    "derived_field_hit_rate": {
+     "alert_level": 1.0,
+     "caused_by_dog": 1.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 1.0,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    },
    "think_on": {
     "runs": 10,
     "mean_ratio": 0.66,
     "field_hit_rate": {
+     "alert_level": 0.9,
+     "caused_by_dog": 0.3,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 1.0,
-     "glass_broken": 0.1,
-     "caused_by_dog": 0.3,
-     "alert_level": 0.9
+     "glass_broken": 0.1
     },
+    "forbidden_rate": 0.4,
+    "parse_fail_rate": 0.0,
     "latency_s": 3.839,
     "prompt_tokens": 1636.0,
     "gen_tokens": 1193.9,
+    "temperature": null,
     "perception_mean": 2.1,
     "inference_mean": 1.2,
     "per_image_acc": 0.98,
-    "forbidden_kw_rate": 0.4,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.82,
+    "derived_field_hit_rate": {
+     "alert_level": 1.0,
+     "caused_by_dog": 1.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 1.0,
+     "glass_broken": 0.1
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    }
   },
   "demo1_glass_table/multi/uniform5_bbox/struct_v2": {
@@ -96,39 +152,67 @@
     "runs": 10,
     "mean_ratio": 0.44,
     "field_hit_rate": {
+     "alert_level": 0.3,
+     "caused_by_dog": 0.0,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.9,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.0,
-     "alert_level": 0.3
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.0,
+    "parse_fail_rate": 0.0,
     "latency_s": 1.165,
     "prompt_tokens": 2469.0,
     "gen_tokens": 348.5,
+    "temperature": null,
     "perception_mean": 1.9,
     "inference_mean": 0.3,
     "per_image_acc": 0.867,
-    "forbidden_kw_rate": 0.0,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.74,
+    "derived_field_hit_rate": {
+     "alert_level": 0.9,
+     "caused_by_dog": 0.9,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.9,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    },
    "think_on": {
     "runs": 10,
     "mean_ratio": 0.6,
     "field_hit_rate": {
+     "alert_level": 0.7,
+     "caused_by_dog": 0.2,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.8,
-     "glass_broken": 0.3,
-     "caused_by_dog": 0.2,
-     "alert_level": 0.7
+     "glass_broken": 0.3
     },
+    "forbidden_rate": 0.2,
+    "parse_fail_rate": 0.0,
     "latency_s": 4.253,
     "prompt_tokens": 2471.0,
     "gen_tokens": 1358.3,
+    "temperature": null,
     "perception_mean": 2.1,
     "inference_mean": 0.9,
     "per_image_acc": 0.811,
-    "forbidden_kw_rate": 0.2,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.74,
+    "derived_field_hit_rate": {
+     "alert_level": 0.8,
+     "caused_by_dog": 0.8,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.8,
+     "glass_broken": 0.3
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    }
   },
   "demo1_glass_table/multi/uniform5_raw/struct_v2": {
@@ -136,39 +220,67 @@
     "runs": 10,
     "mean_ratio": 0.22,
     "field_hit_rate": {
+     "alert_level": 0.0,
+     "caused_by_dog": 0.0,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.1,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.0,
-     "alert_level": 0.0
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.0,
+    "parse_fail_rate": 0.0,
     "latency_s": 1.085,
     "prompt_tokens": 2469.0,
     "gen_tokens": 341.3,
+    "temperature": null,
     "perception_mean": 1.1,
     "inference_mean": 0.0,
     "per_image_acc": 0.622,
-    "forbidden_kw_rate": 0.0,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.26,
+    "derived_field_hit_rate": {
+     "alert_level": 0.1,
+     "caused_by_dog": 0.1,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.1,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    },
    "think_on": {
     "runs": 10,
     "mean_ratio": 0.36,
     "field_hit_rate": {
+     "alert_level": 0.3,
+     "caused_by_dog": 0.2,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.3,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.2,
-     "alert_level": 0.3
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.6,
+    "parse_fail_rate": 0.0,
     "latency_s": 4.166,
     "prompt_tokens": 2471.0,
     "gen_tokens": 1304.3,
+    "temperature": null,
     "perception_mean": 1.3,
     "inference_mean": 0.5,
     "per_image_acc": 0.7,
-    "forbidden_kw_rate": 0.6,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.38,
+    "derived_field_hit_rate": {
+     "alert_level": 0.3,
+     "caused_by_dog": 0.3,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.3,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    }
   },
   "demo1_glass_table/multi/uniform8_bbox/struct_v2": {
@@ -176,39 +288,67 @@
     "runs": 10,
     "mean_ratio": 0.26,
     "field_hit_rate": {
+     "alert_level": 0.1,
+     "caused_by_dog": 0.0,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.1,
-     "glass_broken": 0.1,
-     "caused_by_dog": 0.0,
-     "alert_level": 0.1
+     "glass_broken": 0.1
     },
+    "forbidden_rate": 0.2,
+    "parse_fail_rate": 0.0,
     "latency_s": 1.537,
     "prompt_tokens": 3721.0,
     "gen_tokens": 479.9,
+    "temperature": null,
     "perception_mean": 1.2,
     "inference_mean": 0.1,
     "per_image_acc": 0.733,
-    "forbidden_kw_rate": 0.2,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.22,
+    "derived_field_hit_rate": {
+     "alert_level": 0.0,
+     "caused_by_dog": 0.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.0,
+     "glass_broken": 0.1
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    },
    "think_on": {
     "runs": 10,
     "mean_ratio": 0.66,
     "field_hit_rate": {
+     "alert_level": 0.7,
+     "caused_by_dog": 0.3,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.7,
-     "glass_broken": 0.6,
-     "caused_by_dog": 0.3,
-     "alert_level": 0.7
+     "glass_broken": 0.6
     },
+    "forbidden_rate": 0.3,
+    "parse_fail_rate": 0.0,
     "latency_s": 4.662,
     "prompt_tokens": 3723.0,
     "gen_tokens": 1516.3,
+    "temperature": null,
     "perception_mean": 2.3,
     "inference_mean": 1.0,
     "per_image_acc": 0.727,
-    "forbidden_kw_rate": 0.3,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.74,
+    "derived_field_hit_rate": {
+     "alert_level": 0.7,
+     "caused_by_dog": 0.7,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.7,
+     "glass_broken": 0.6
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    }
   },
   "demo1_glass_table/multi/uniform8_raw/struct_v2": {
@@ -216,39 +356,67 @@
     "runs": 10,
     "mean_ratio": 0.2,
     "field_hit_rate": {
+     "alert_level": 0.0,
+     "caused_by_dog": 0.0,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.0,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.0,
-     "alert_level": 0.0
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.2,
+    "parse_fail_rate": 0.0,
     "latency_s": 1.436,
     "prompt_tokens": 3721.0,
     "gen_tokens": 442.2,
+    "temperature": null,
     "perception_mean": 1.0,
     "inference_mean": 0.0,
     "per_image_acc": 0.627,
-    "forbidden_kw_rate": 0.2,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.2,
+    "derived_field_hit_rate": {
+     "alert_level": 0.0,
+     "caused_by_dog": 0.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.0,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    },
    "think_on": {
     "runs": 10,
     "mean_ratio": 0.26,
     "field_hit_rate": {
+     "alert_level": 0.1,
+     "caused_by_dog": 0.0,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.1,
-     "glass_broken": 0.1,
-     "caused_by_dog": 0.0,
-     "alert_level": 0.1
+     "glass_broken": 0.1
     },
+    "forbidden_rate": 0.5,
+    "parse_fail_rate": 0.0,
     "latency_s": 4.373,
     "prompt_tokens": 3723.0,
     "gen_tokens": 1475.1,
+    "temperature": null,
     "perception_mean": 1.2,
     "inference_mean": 0.1,
     "per_image_acc": 0.553,
-    "forbidden_kw_rate": 0.5,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.28,
+    "derived_field_hit_rate": {
+     "alert_level": 0.1,
+     "caused_by_dog": 0.1,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.1,
+     "glass_broken": 0.1
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    }
   },
   "demo1_glass_table/multi/kfctx8_bbox/struct_v2": {
@@ -256,39 +424,67 @@
     "runs": 10,
     "mean_ratio": 0.3,
     "field_hit_rate": {
+     "alert_level": 0.2,
+     "caused_by_dog": 0.1,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.2,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.1,
-     "alert_level": 0.2
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.0,
+    "parse_fail_rate": 0.0,
     "latency_s": 1.552,
     "prompt_tokens": 3720.0,
     "gen_tokens": 467.7,
+    "temperature": null,
     "perception_mean": 1.2,
     "inference_mean": 0.3,
     "per_image_acc": 0.457,
-    "forbidden_kw_rate": 0.0,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.32,
+    "derived_field_hit_rate": {
+     "alert_level": 0.2,
+     "caused_by_dog": 0.2,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.2,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    },
    "think_on": {
     "runs": 10,
     "mean_ratio": 0.2,
     "field_hit_rate": {
+     "alert_level": 0.0,
+     "caused_by_dog": 0.0,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.0,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.0,
-     "alert_level": 0.0
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.2,
+    "parse_fail_rate": 0.0,
     "latency_s": 4.523,
     "prompt_tokens": 3722.0,
     "gen_tokens": 1524.2,
+    "temperature": null,
     "perception_mean": 1.0,
     "inference_mean": 0.0,
     "per_image_acc": 0.514,
-    "forbidden_kw_rate": 0.2,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.2,
+    "derived_field_hit_rate": {
+     "alert_level": 0.0,
+     "caused_by_dog": 0.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.0,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    }
   },
   "demo1_glass_table/multi/kfctx8_raw/struct_v2": {
@@ -296,39 +492,67 @@
     "runs": 10,
     "mean_ratio": 0.26,
     "field_hit_rate": {
+     "alert_level": 0.1,
+     "caused_by_dog": 0.1,
      "dog_was_on_table": 1.0,
      "furniture_fallen": 0.1,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.1,
-     "alert_level": 0.1
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.0,
+    "parse_fail_rate": 0.0,
     "latency_s": 1.478,
     "prompt_tokens": 3720.0,
     "gen_tokens": 469.2,
+    "temperature": null,
     "perception_mean": 1.1,
     "inference_mean": 0.2,
     "per_image_acc": 0.464,
-    "forbidden_kw_rate": 0.0,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.26,
+    "derived_field_hit_rate": {
+     "alert_level": 0.1,
+     "caused_by_dog": 0.1,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.1,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    },
    "think_on": {
     "runs": 10,
     "mean_ratio": 0.28,
     "field_hit_rate": {
+     "alert_level": 0.2,
+     "caused_by_dog": 0.1,
      "dog_was_on_table": 0.9,
      "furniture_fallen": 0.2,
-     "glass_broken": 0.0,
-     "caused_by_dog": 0.1,
-     "alert_level": 0.2
+     "glass_broken": 0.0
     },
+    "forbidden_rate": 0.4,
+    "parse_fail_rate": 0.0,
     "latency_s": 4.678,
     "prompt_tokens": 3722.0,
     "gen_tokens": 1536.0,
+    "temperature": null,
     "perception_mean": 1.1,
     "inference_mean": 0.3,
     "per_image_acc": 0.514,
-    "forbidden_kw_rate": 0.4,
-    "parse_fail_rate": 0.0
+    "derived_mean_ratio": 0.24,
+    "derived_field_hit_rate": {
+     "alert_level": 0.1,
+     "caused_by_dog": 0.1,
+     "dog_was_on_table": 0.9,
+     "furniture_fallen": 0.1,
+     "glass_broken": 0.0
+    },
+    "source_runs": [
+     "gemma4_e2b__20261211-205520.jsonl",
+     "gemma4_e2b__20261211-205719.jsonl",
+     "multi_gemma4_e2b.jsonl"
+    ]
    }
   },
   "demo1_glass_table/multi/kf3_bbox/open": {
@@ -859,10 +1083,18 @@
     "perception_mean": 2.0,
     "inference_mean": 1.8,
     "per_image_acc": 0.74,
+    "derived_mean_ratio": 0.8,
+    "derived_field_hit_rate": {
+     "alert_level": 1.0,
+     "caused_by_dog": 1.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 1.0,
+     "glass_broken": 0.0
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    },
    "think_on": {
@@ -884,10 +1116,18 @@
     "perception_mean": 2.0,
     "inference_mean": 1.5,
     "per_image_acc": 1.0,
+    "derived_mean_ratio": 0.8,
+    "derived_field_hit_rate": {
+     "alert_level": 1.0,
+     "caused_by_dog": 1.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 1.0,
+     "glass_broken": 0.0
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    }
   },
@@ -911,10 +1151,18 @@
     "perception_mean": 2.0,
     "inference_mean": 2.0,
     "per_image_acc": 0.8,
+    "derived_mean_ratio": 0.8,
+    "derived_field_hit_rate": {
+     "alert_level": 1.0,
+     "caused_by_dog": 1.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 1.0,
+     "glass_broken": 0.0
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    },
    "think_on": {
@@ -936,10 +1184,18 @@
     "perception_mean": 2.1,
     "inference_mean": 1.5,
     "per_image_acc": 0.98,
+    "derived_mean_ratio": 0.82,
+    "derived_field_hit_rate": {
+     "alert_level": 1.0,
+     "caused_by_dog": 1.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 1.0,
+     "glass_broken": 0.1
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    }
   },
@@ -963,10 +1219,18 @@
     "perception_mean": 1.8,
     "inference_mean": 0.0,
     "per_image_acc": 0.844,
+    "derived_mean_ratio": 0.68,
+    "derived_field_hit_rate": {
+     "alert_level": 0.8,
+     "caused_by_dog": 0.8,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.8,
+     "glass_broken": 0.0
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    },
    "think_on": {
@@ -988,10 +1252,18 @@
     "perception_mean": 2.3,
     "inference_mean": 0.9,
     "per_image_acc": 0.844,
+    "derived_mean_ratio": 0.82,
+    "derived_field_hit_rate": {
+     "alert_level": 0.9,
+     "caused_by_dog": 0.9,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.9,
+     "glass_broken": 0.4
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    }
   },
@@ -1015,10 +1287,18 @@
     "perception_mean": 1.1,
     "inference_mean": 0.2,
     "per_image_acc": 0.633,
+    "derived_mean_ratio": 0.26,
+    "derived_field_hit_rate": {
+     "alert_level": 0.1,
+     "caused_by_dog": 0.1,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.1,
+     "glass_broken": 0.0
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    },
    "think_on": {
@@ -1040,10 +1320,18 @@
     "perception_mean": 1.9,
     "inference_mean": 0.8,
     "per_image_acc": 0.7,
+    "derived_mean_ratio": 0.64,
+    "derived_field_hit_rate": {
+     "alert_level": 0.7,
+     "caused_by_dog": 0.7,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.7,
+     "glass_broken": 0.1
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    }
   },
@@ -1067,10 +1355,18 @@
     "perception_mean": 1.2,
     "inference_mean": 0.1,
     "per_image_acc": 0.733,
+    "derived_mean_ratio": 0.22,
+    "derived_field_hit_rate": {
+     "alert_level": 0.0,
+     "caused_by_dog": 0.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.0,
+     "glass_broken": 0.1
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    },
    "think_on": {
@@ -1092,10 +1388,18 @@
     "perception_mean": 1.7,
     "inference_mean": 0.4,
     "per_image_acc": 0.74,
+    "derived_mean_ratio": 0.5,
+    "derived_field_hit_rate": {
+     "alert_level": 0.4,
+     "caused_by_dog": 0.4,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.4,
+     "glass_broken": 0.3
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    }
   },
@@ -1119,10 +1423,18 @@
     "perception_mean": 1.1,
     "inference_mean": 0.0,
     "per_image_acc": 0.613,
+    "derived_mean_ratio": 0.2,
+    "derived_field_hit_rate": {
+     "alert_level": 0.0,
+     "caused_by_dog": 0.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.0,
+     "glass_broken": 0.0
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    },
    "think_on": {
@@ -1144,10 +1456,18 @@
     "perception_mean": 1.1,
     "inference_mean": 0.3,
     "per_image_acc": 0.547,
+    "derived_mean_ratio": 0.28,
+    "derived_field_hit_rate": {
+     "alert_level": 0.2,
+     "caused_by_dog": 0.1,
+     "dog_was_on_table": 0.7,
+     "furniture_fallen": 0.2,
+     "glass_broken": 0.2
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    }
   },
@@ -1171,10 +1491,18 @@
     "perception_mean": 1.5,
     "inference_mean": 0.8,
     "per_image_acc": 0.521,
+    "derived_mean_ratio": 0.5,
+    "derived_field_hit_rate": {
+     "alert_level": 0.5,
+     "caused_by_dog": 0.5,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.5,
+     "glass_broken": 0.0
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    },
    "think_on": {
@@ -1196,10 +1524,18 @@
     "perception_mean": 1.0,
     "inference_mean": 0.0,
     "per_image_acc": 0.45,
+    "derived_mean_ratio": 0.2,
+    "derived_field_hit_rate": {
+     "alert_level": 0.0,
+     "caused_by_dog": 0.0,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.0,
+     "glass_broken": 0.0
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    }
   },
@@ -1223,10 +1559,18 @@
     "perception_mean": 1.5,
     "inference_mean": 0.7,
     "per_image_acc": 0.557,
+    "derived_mean_ratio": 0.44,
+    "derived_field_hit_rate": {
+     "alert_level": 0.4,
+     "caused_by_dog": 0.4,
+     "dog_was_on_table": 1.0,
+     "furniture_fallen": 0.4,
+     "glass_broken": 0.0
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    },
    "think_on": {
@@ -1248,10 +1592,18 @@
     "perception_mean": 0.9,
     "inference_mean": 0.1,
     "per_image_acc": 0.479,
+    "derived_mean_ratio": 0.22,
+    "derived_field_hit_rate": {
+     "alert_level": 0.1,
+     "caused_by_dog": 0.1,
+     "dog_was_on_table": 0.8,
+     "furniture_fallen": 0.1,
+     "glass_broken": 0.0
+    },
     "source_runs": [
      "gemma4_e2b__20261211-205520.jsonl",
      "gemma4_e2b__20261211-205719.jsonl",
-     "gemma4_e2b__20261211-210318.jsonl"
+     "multi_gemma4_e2b.jsonl"
     ]
    }
   },
@@ -1975,6 +2327,7 @@
  "merged_runs": [
   "gemma4_e2b__20261211-205520.jsonl",
   "gemma4_e2b__20261211-205719.jsonl",
-  "gemma4_e2b__20261211-210318.jsonl"
+  "gemma4_e2b__20261211-210318.jsonl",
+  "multi_gemma4_e2b.jsonl"
  ]
 }

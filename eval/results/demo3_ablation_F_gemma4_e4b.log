@@ -1,0 +1,27 @@
+F_kf7_first_n4 run0 pulled=False alert=normal seen=0/5 2.78s
+F_kf7_first_n4 run1 pulled=False alert=normal seen=0/5 1.86s
+F_kf7_first_n4 run2 pulled=True alert=warning seen=4/5 1.91s
+F_kf7_first_n4 run3 pulled=True alert=warning seen=4/5 1.9s
+F_kf7_first_n4 run4 pulled=False alert=normal seen=0/5 1.83s
+F_kf7_first_n4 run5 pulled=False alert=normal seen=0/5 1.83s
+F_kf7_first_n4 run6 pulled=True alert=warning seen=4/5 1.95s
+F_kf7_first_n4 run7 pulled=False alert=normal seen=0/5 1.81s
+F_kf7_first_n4 run8 pulled=False alert=normal seen=0/5 1.83s
+F_kf7_first_n4 run9 pulled=True alert=warning seen=4/5 1.88s
+F_n4_plus_kf7 run0 pulled=False alert=normal seen=0/5 2.99s
+F_n4_plus_kf7 run1 pulled=False alert=normal seen=0/5 2.0s
+F_n4_plus_kf7 run2 pulled=False alert=normal seen=0/5 2.07s
+F_n4_plus_kf7 run3 pulled=False alert=normal seen=0/5 1.94s
+F_n4_plus_kf7 run4 pulled=False alert=normal seen=0/5 2.01s
+F_n4_plus_kf7 run5 pulled=False alert=normal seen=0/5 2.01s
+F_n4_plus_kf7 run6 pulled=False alert=normal seen=0/5 2.06s
+F_n4_plus_kf7 run7 pulled=False alert=normal seen=0/5 1.99s
+F_n4_plus_kf7 run8 pulled=False alert=normal seen=0/5 1.61s
+F_n4_plus_kf7 run9 pulled=False alert=normal seen=0/5 1.64s
+
+| 組 | 影格 | 拉窗簾 | warning | 拉扯畫面被標 pulled |
+|---|---|---|---|---|
+| F_kf7_first_n4 | 0.2 1.8 2.8 4.2 5.2 6.2 7.2 | 4/10 | 4/10 | 16/50 |
+| F_n4_plus_kf7 | 0.2 0.2 1.8 2.8 4.2 5.2 6.2 7.2 | 0/10 | 0/10 | 0/50 |
+
+-> eval\results\demo3_ablation_gemma4_e4b.jsonl

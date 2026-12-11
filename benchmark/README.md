@@ -3,12 +3,12 @@
 用來比較不同模型、不同輸入方式（有框／無框、選幾張圖、提示詞、think 開關），判讀監視器畫面的能力。
 每個 case 都自帶**圖片、prompt、JSON schema、可接受答案**，可以直接丟給任何支援看圖的 LLM。
 
-目前收錄兩支影片，共 147 個 case：
+目前收錄兩支影片，共 151 個 case：
 
 | 資料集 | 內容 | 有框／無框 | case 數 |
 |---|---|---|---|
 | `demo1_glass_table` | 白狗跳下玻璃餐桌、桌子翻倒、玻璃碎裂（14.8 秒） | 兩版都有 | 78 |
-| `demo3_curtain_pull` | 哈士奇咬住窗簾往房間裡拖，之後放開；左下角還有第二隻狗（取前 15 秒） | **只有有框版**（沒有原始影片） | 69 |
+| `demo3_curtain_pull` | 哈士奇咬住窗簾往房間裡拖，之後放開；左下角還有第二隻狗（取前 15 秒） | **只有有框版**（沒有原始影片） | 73 |
 
 每個資料集的輸入都分別搭配 v2、v3 兩版 prompt（見下方「Prompt 版本」）。
 
@@ -21,6 +21,8 @@ benchmark/
 ├── README.md
 ├── run_benchmark.py                     # 對任一 Ollama 模型跑 case 並自動計分
 ├── make_baseline.py                     # 把 runs/ 的結果合併成基準檔
+├── compare_derived.py                   # 比較事件欄位：模型自填 vs 程式推導 vs 聯集（不呼叫模型）
+├── reports/derived_comparison.md        # 上面這支的輸出
 ├── cases/
 │   ├── demo1_glass_table.jsonl          # 一行一個 case
 │   └── demo3_curtain_pull.jsonl
@@ -38,6 +40,8 @@ benchmark/
 │   │   ├── kf7_bbox/                    # 前 15 秒內的 7 張 keyframe
 │   │   ├── uniform5_bbox/               # 0、3.5、7、10.5、14 秒
 │   │   ├── uniform8_bbox/               # 每 2 秒 1 張，共 8 張
+│   │   ├── refkf8_bbox/                 # 參考畫面（0 秒）+ 7 張 keyframe
+│   │   ├── refkf7_bbox/                 # 參考畫面（0 秒）取代第 1 張 keyframe
 │   │   └── single_frames_0.5s/          # 0–15 秒每 0.5 秒 1 張，共 31 張
 │   ├── prompts/
 │   └── ground_truth_source.json
@@ -67,11 +71,15 @@ benchmark/
 
 | suite | prompt | 數量 | 內容 |
 |---|---|---|---|
-| `multi_image_event` | `struct_v2` | 3 | `kf7`（7 張 keyframe）、`uniform5`、`uniform8`，都是有框版 |
-| `multi_image_event` | `struct_v3` | 3 | 同上，prompt 多一句偵測框說明 |
+| `multi_image_event` | `struct_v2` | 5 | `kf7`（7 張 keyframe）、`uniform5`、`uniform8`、`refkf8`、`refkf7`，都是有框版 |
+| `multi_image_event` | `struct_v3` | 5 | 同上，prompt 多一句偵測框說明 |
 | `multi_image_event` | `open` | 1 | `kf7` 開放式描述 |
 | `single_frame` | `single_v2` | 31 | 0–15 秒每 0.5 秒一張 |
 | `single_frame` | `single_v3` | 31 | 同上，prompt 多一句偵測框說明 |
+
+`refkf8`、`refkf7` 是「事件前參考畫面 + keyframe」的選圖，參考畫面用片段的第一格（0 秒，窗簾還正常）。
+`refkf8` 是把參考畫面加在 7 張 keyframe 前面；`refkf7` 是用它取代第 1 張 keyframe（0.2 秒，那時窗簾已經被狗弄歪了）。
+原因見 `eval/demo3_kf7_ablation.md`。
 
 影片內容（標註細節見 `data/demo3_curtain_pull/ground_truth_source.json`）：
 - 0 秒：整個畫面偏綠（攝影機剛啟動），沒有框。
@@ -122,6 +130,7 @@ benchmark/
 | `recommended_options` | 測試時的參數：`temperature 1.0`、`num_ctx 16384` |
 | `scoring` | `accepted_values`（比對欄位）或 `regex`（開放式描述用關鍵字比對） |
 | `ground_truth` | 可接受答案，見下一節 |
+| `derivation` | （多圖結構化 case）從逐張答案推導事件欄位的規則，見「程式推導事件欄位」 |
 
 ### ground_truth 與計分
 
@@ -187,6 +196,47 @@ messages = system + [{"role": "user", "content": content}]
 ```
 
 拿到輸出後，可以用 `run_benchmark.py` 裡的 `score(case, content)` 計分。
+
+### 程式推導事件欄位
+
+多圖結構化 case 帶有 `derivation` 規則：把能從逐張答案推出的事件欄位，改由程式推導；推不出來的欄位沿用模型自己的答案。
+`run_benchmark.py` 會同時印出「得分率」（模型自填）和「推導後」兩欄；基準檔裡對應的是 `mean_ratio` 和 `derived_mean_ratio`。
+
+| 影片 | 推導的欄位 | 規則 |
+|---|---|---|
+| demo1 | `dog_was_on_table` | 任一張 `dog_location = on_table` |
+| demo1 | `furniture_fallen` | 任一張 `table_state` 是 `tipping` 或 `fallen`（逐張正解本來就接受 tipping） |
+| demo1 | `caused_by_dog` | 有翻倒，而且狗上過桌 |
+| demo1 | `alert_level` | 翻倒 → critical；上過桌 → warning；否則 normal |
+| demo3 | `dog_pulled_curtain` | 任一張窗簾 `pulled`，或狗的動作是 `biting_pulling` |
+| demo3 | `curtain_fallen` | 任一張窗簾 `fallen` |
+| demo3 | `still_pulling_at_end` | 最後一張狗的動作是 `biting_pulling` |
+| demo3 | `alert_level` | 掉下 → critical；有拉 → warning；否則 normal |
+
+`glass_broken`、`multiple_dogs` 推不出來，沿用模型的答案。
+
+已存的跑分可以直接重新計分比較，不用重跑模型：
+
+```powershell
+uv run python benchmark/compare_derived.py
+```
+
+另外也會算「聯集」：模型或推導任一說「有」就算有，警報取較高的等級。結果見 `reports/derived_comparison.md`：
+
+| 資料集 | 模型 | 模型自填（think 關／開） | 推導後 | 聯集 |
+|---|---|---|---|---|
+| demo1 | E2B | 41%／46% | 47%／52% | 48%／53% |
+| demo1 | E4B | 92%／96% | 92%／97% | 97%／97% |
+| demo3 | E2B | 45%／49% | 48%／54% | 48%／53% |
+| demo3 | E4B | 61%／59% | 62%／61% | 61%／59% |
+
+- **E2B：推導有幫助**，平均 +3 到 +6 分。個別組合最多 +32（demo1 uniform5 有框），很少變差（最多 −4）。E2B 常常逐張看到了，事件欄位卻沒跟著答「是」。
+- **E4B：平均差不多，但兩個方向都有。**
+  - demo1 kf3 有框 +36：逐張說桌子「傾斜」，事件欄位卻答沒翻倒。
+  - kfctx8 有框 −24、uniform8 無框 −18：E4B 逐張判讀很保守，桌子倒後常答 `unclear`，但事件欄位答對了，推導反而改錯。
+  - 所以 E4B 用「聯集」最好（demo1 think 關 92% → 97%）。
+- **誤報**：demo3 有兩欄的正解是「否」（窗簾掉下、最後還在拉）。推導在這兩欄的錯誤**最少**，例如 E4B think on，200 次中模型自填錯 19 次、推導錯 11 次、聯集錯 19 次。
+- ⚠️ **限制**：兩支影片都有發生事件，沒有「什麼都沒發生」的片段，所以還量不到推導或聯集在平靜畫面上會不會誤報。
 
 ### 把結果存成基準
 
@@ -267,6 +317,10 @@ uv run python benchmark/make_baseline.py --out baselines/<模型>__demo1_glass_t
 | uniform5 | 5 | v3 | **64%** | **40%** | 46% | 13% |
 | uniform8 | 8 | v2 | 40% | 0% | 44% | 7% |
 | uniform8 | 8 | v3 | 40% | 0% | 40% | 0% |
+| refkf8 | 8 | v2 | 40% | 0% | 40% | 0% |
+| refkf8 | 8 | v3 | 40% | 0% | 42% | 3% |
+| refkf7 | 7 | v2 | 42% | 3% | 62% | 43% |
+| refkf7 | 7 | v3 | 64% | **43%** | 56% | 33% |
 
 - **延遲**：think off 1.3–1.6 秒，think on 4.7–5.4 秒。7 張約 3,340 tokens。
 - JSON 沒有解析失敗。
@@ -354,12 +408,20 @@ E4B＝`gemma4:e4b`（7.5B，Q4_K_M），跑法和 E2B 完全相同：temperature
 | uniform5 | 5 | v3 | 40%（64%） | **67%（80%）** | 13%（46%） | **67%（80%）** |
 | uniform8 | 8 | v2 | 0%（40%） | 13%（48%） | 7%（44%） | 0%（40%） |
 | uniform8 | 8 | v3 | 0%（40%） | 0%（40%） | 0%（40%） | 10%（46%） |
+| refkf8 | 8 | v2 | 0%（40%） | 47%（66%） | 0%（40%） | 50%（60%） |
+| refkf8 | 8 | v3 | 0%（40%） | 47%（68%） | 3%（42%） | 43%（56%） |
+| refkf7 | 7 | v2 | 3%（42%） | **67%（78%）** | 43%（62%） | 60%（72%） |
+| refkf7 | 7 | v3 | 43%（64%） | 60%（74%） | 33%（56%） | 40%（58%） |
 
 - **uniform5 的 67%**：拉窗簾 10/10、警報 warning 10/10、第二隻狗 0/10。E4B 在這組四種設定都一樣，非常穩定。
   - 但逐張判讀時，會把第 2 張的「窗簾被拉開」一路沿用到 10.5、14 秒。
 - **kf7（7 張）和 uniform8（8 張），E4B 也幾乎看不出來**，雖然 kf7 有 5 張都是狗咬著窗簾。
   - **原因已查出（見 `eval/demo3_kf7_ablation.md`）**：kf7 的第 1 張（0.2 秒）窗簾已經被狗弄歪了。E4B 是拿第 1 張當「原本的樣子」來比較，所以後面窗簾拉得更開也不覺得有變化。
   - 把第 1 張拿掉，或換成窗簾正常的 0 秒、0.5 秒畫面，kf7 就變成 10/10。張數不是原因。
+- **新的選圖 `refkf7`、`refkf8`（事件前參考畫面 + keyframe）**：
+  - `refkf7`（0 秒參考畫面取代 0.2 秒那張）：E4B 拉窗簾 10/10，和 uniform5 一樣好。
+  - `refkf8`（只在前面加上參考畫面，0.2 秒那張保留）：E4B 只有 7/10，窗簾已歪的畫面還是有干擾。
+  - E2B 在 `refkf7` 也有部分改善：think off v3 拉窗簾 8/10、think on 6–7/10，原本 kf7 是 0–4/10。
 - **第二隻狗**：E4B 全部 0/10。
 - **幻覺**：E4B 完全沒有亂標 `person_present`（E2B 每組 1–6 次）。但在認不出事件的組合，會標 `no_event`。
 - **開放式**：E4B 也沒有提到窗簾（0/10）。
@@ -371,9 +433,13 @@ E4B＝`gemma4:e4b`（7.5B，Q4_K_M），跑法和 E2B 完全相同：temperature
 ### 綜合
 
 1. **E4B 明顯比 E2B 強**，延遲只多約 30%。在 5–8 張、think off 的條件下，demo1 幾乎滿分（約 1.6–2.2 秒）。
-2. **E4B 擅長大範圍的場景變化**，例如桌子翻倒、玻璃碎。**「物件被拉動」（窗簾）和「畫面角落的第二隻狗」，兩個模型都抓不到。**
+2. **E4B 擅長大範圍的場景變化**，例如桌子翻倒、玻璃碎。**「畫面角落的第二隻狗」兩個模型都抓不到。**「物件被拉動」（窗簾）要有參考畫面才抓得到（見第 4 點）。
 3. **框沒有穩定的幫助。** 在 demo1 的 kf3，兩個模型都是無框比較好，E4B 的差距更大（100% 對 48%）。
-4. **第 1 張要是「事情發生前」的正常畫面。** E4B 是和第 1 張比較來發現變化。pipeline 目前的第 1 張 keyframe 是「第一次偵測到狗」，那時狗常常已經在碰東西了（見 `eval/demo3_kf7_ablation.md`）。
+4. **第 1 張要是「事情發生前」的正常畫面，而且最好拿掉「第一次偵測到狗」那張。**
+   - demo3 用 `refkf7` 選圖後，E4B 從 0/10 變成 10/10，E2B 也有部分改善。
+   - 參考畫面要早到「物件還正常」的時候。「偵測到狗之前的最後一格」不夠早，因為那時狗已經碰到窗簾了。
+   - demo1 的事後畫面本身就很明顯（桌子倒、玻璃碎），沒有參考畫面也認得出來，所以參考畫面的效果不明顯。
+   - 詳見 `eval/demo3_kf7_ablation.md`。
 5. 再提醒一次：demo1 的核心 5 項全是「是」，demo3 有 2 項是「否」，兩支影片的分數不能直接比較。
 
 ---
@@ -398,3 +464,5 @@ E4B＝`gemma4:e4b`（7.5B，Q4_K_M），跑法和 E2B 完全相同：temperature
 | v3 基準 | 2026-12-11 | E2B 跑完 v3：多圖 think 關/開各 10 次，單張 1 次。用 `make_baseline.py` 合併進基準檔，78 個 case 都有基準 |
 | demo3 | 2026-12-11 | 新增 `demo3_curtain_pull`（前 15 秒，只有有框版），69 個 case，附 E2B 基準。`run_benchmark.py` 的 `--baseline` 可以一次給多個檔案 |
 | E4B 基準 | 2026-12-11 | 兩支影片都用 `gemma4:e4b` 跑完同樣的測試（多圖 think 關/開各 10 次，單張 1 次），新增兩個 E4B 基準檔 |
+| 參考畫面選圖 | 2026-12-12 | demo3 新增 `refkf8`、`refkf7`（事件前參考畫面 + keyframe），共 4 個 case，E2B、E4B 都有基準。demo1 的第 1 張 keyframe 本身就是參考畫面，不另外加 |
+| 程式推導 | 2026-12-12 | 多圖結構化 case 加上 `derivation`，`run_benchmark.py` 多一欄「推導後」。新增 `compare_derived.py`；`make_baseline.py --rescore` 可以替舊跑分補上推導後分數，四個基準檔都已補上 |
