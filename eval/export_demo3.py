@@ -36,6 +36,10 @@ SETS = {
     # 事件前參考畫面（片段第一格，0 s，窗簾還正常）+ keyframe。見 eval/demo3_kf7_ablation.md
     "refkf8": [0, 5, 45, 71, 106, 131, 156, 181],  # 參考畫面 + 全部 7 張 keyframe
     "refkf7": [0, 45, 71, 106, 131, 156, 181],  # 參考畫面取代第 1 張 keyframe（0.2 s first_detection）
+    # kf7 減量：拿掉 0.2 s（窗簾已歪）和 5.24、6.24 s（和 4.24 s 幾乎一樣）
+    "kf4": [45, 71, 106, 181],  # 1.8（剛咬住、窗簾大致正常）、2.84（開始拉）、4.24（拉最開）、7.24（鬆口）
+    "kf3": [45, 106, 181],  # 1.8、4.24、7.24
+    "refkf4": [0, 71, 106, 181],  # 0 s 參考畫面取代 kf4 的 1.8 s
 }
 SELECTION_DESC = {
     "kf7": "pipeline 在前 15 秒內的 7 張 keyframe（keyframes.csv）",
@@ -43,6 +47,9 @@ SELECTION_DESC = {
     "uniform8": "每 2 秒取 1 張，共 8 張",
     "refkf8": "事件前參考畫面（片段第一格 0 s）+ 7 張 keyframe，共 8 張",
     "refkf7": "事件前參考畫面（0 s）取代第 1 張 keyframe（0.2 s），共 7 張",
+    "kf4": "kf7 減量：1.8、2.84、4.24、7.24 秒（拿掉窗簾已歪的 0.2 秒和重複的 5.24、6.24 秒），共 4 張",
+    "kf3": "kf7 減量：1.8、4.24、7.24 秒，共 3 張",
+    "refkf4": "事件前參考畫面（0 s）+ 2.84、4.24、7.24 秒，共 4 張",
 }
 
 ACTION = ["biting_pulling", "sniffing", "standing", "walking", "running", "jumping", "lying", "not_visible"]
@@ -59,7 +66,6 @@ SYS_MULTI = f"""你是居家寵物監視器的事件分析模組。你會收到�
   - curtain_state：normal＝窗簾正常垂掛；pulled＝窗簾被拉離原位；fallen＝窗簾或窗簾桿掉下來；unclear＝這張畫面單獨看無法判斷。
 - dog_pulled_curtain：整段期間狗是否曾咬住或拉扯窗簾。
 - curtain_fallen：窗簾或窗簾桿是否被扯下、掉落或撕破。
-- multiple_dogs：畫面中是否出現不只一隻狗。
 - still_pulling_at_end：最後一張畫面時，狗是否還在拉扯窗簾。
 - keywords：從清單中選出所有符合的事件標籤。
 {ge.ALERT_DEF}
@@ -102,14 +108,13 @@ def schema_multi(n):
             },
             "dog_pulled_curtain": {"type": "boolean"},
             "curtain_fallen": {"type": "boolean"},
-            "multiple_dogs": {"type": "boolean"},
             "still_pulling_at_end": {"type": "boolean"},
             "keywords": {"type": "array", "items": {"type": "string", "enum": GT["keywords"]}},
             "alert_level": {"type": "string", "enum": ALERT},
             "report": {"type": "string"},
         },
         "required": [
-            "per_image", "dog_pulled_curtain", "curtain_fallen", "multiple_dogs",
+            "per_image", "dog_pulled_curtain", "curtain_fallen",
             "still_pulling_at_end", "keywords", "alert_level", "report",
         ],
     }
@@ -128,13 +133,13 @@ SCHEMA_SINGLE = {
     "required": ["dog_visible", "dog_action", "curtain_state", "object_damaged", "alert_level", "report"],
 }
 
-# 程式推導：能從逐張答案推出的事件欄位（multiple_dogs 推不出來，沿用模型的答案）
+# 程式推導：從逐張答案推出事件欄位
 _PULLED = {"op": "or", "of": [{"op": "any", "where": {"curtain_state": ["pulled"]}},
                               {"op": "any", "where": {"dog_action": ["biting_pulling"]}}]}
 _FALLEN = {"op": "any", "where": {"curtain_state": ["fallen"]}}
 DERIVATION = {
     "note": "任一張窗簾 pulled 或狗 biting_pulling → 有拉；任一張 fallen → 掉下；最後一張 biting_pulling → 還在拉；"
-            "警報：掉下 critical、有拉 warning、否則 normal。multiple_dogs 沿用模型答案",
+            "警報：掉下 critical、有拉 warning、否則 normal",
     "rules": {
         "dog_pulled_curtain": _PULLED,
         "curtain_fallen": _FALLEN,

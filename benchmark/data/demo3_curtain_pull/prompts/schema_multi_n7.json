@@ -52,9 +52,6 @@
     "curtain_fallen": {
       "type": "boolean"
     },
-    "multiple_dogs": {
-      "type": "boolean"
-    },
     "still_pulling_at_end": {
       "type": "boolean"
     },
@@ -95,7 +92,6 @@
     "per_image",
     "dog_pulled_curtain",
     "curtain_fallen",
-    "multiple_dogs",
     "still_pulling_at_end",
     "keywords",
     "alert_level",

@@ -25,12 +25,11 @@
  "event": {
   "dog_pulled_curtain": true,
   "curtain_fallen": false,
-  "multiple_dogs": true,
   "still_pulling_at_end": false,
   "alert_level": "warning"
  },
  "event_note": "三組選圖的最後一張分別是 7.24 s、14.0 s、14.0 s，狗都已經鬆口，所以 still_pulling_at_end 一律是 false",
- "perception": ["dog_pulled_curtain", "curtain_fallen", "multiple_dogs"],
+ "perception": ["dog_pulled_curtain", "curtain_fallen"],
  "inference": ["still_pulling_at_end", "alert_level"],
  "keywords": [
   "pet_pulling_object", "curtain_disturbed", "multiple_pets", "pet_on_furniture", "pet_jumping",
